@@ -1,0 +1,6711 @@
+﻿$PBExportHeader$m_principal.srm
+$PBExportComments$Menú principal del sistema
+forward
+global type m_principal from menu
+end type
+type menu_archivos from menu within m_principal
+end type
+type asociados from menu within menu_archivos
+end type
+type sucursal from menu within menu_archivos
+end type
+type contactos from menu within menu_archivos
+end type
+type m_3 from menu within menu_archivos
+end type
+type tipodcmtos from menu within menu_archivos
+end type
+type dcmtos-comercial from menu within tipodcmtos
+end type
+type dcmtos-identidad from menu within tipodcmtos
+end type
+type tipodcmtos from menu within menu_archivos
+dcmtos-comercial dcmtos-comercial
+dcmtos-identidad dcmtos-identidad
+end type
+type paises from menu within menu_archivos
+end type
+type m_departamentos from menu within menu_archivos
+end type
+type m_provincias from menu within menu_archivos
+end type
+type m_distritos from menu within menu_archivos
+end type
+type m_localidades from menu within menu_archivos
+end type
+type m_sectores from menu within menu_archivos
+end type
+type ubigeos from menu within menu_archivos
+end type
+type m_salir from menu within menu_archivos
+end type
+type menu_archivos from menu within m_principal
+asociados asociados
+sucursal sucursal
+contactos contactos
+m_3 m_3
+tipodcmtos tipodcmtos
+paises paises
+m_departamentos m_departamentos
+m_provincias m_provincias
+m_distritos m_distritos
+m_localidades m_localidades
+m_sectores m_sectores
+ubigeos ubigeos
+m_salir m_salir
+end type
+type m_configuraciones from menu within m_principal
+end type
+type m_catalogos from menu within m_configuraciones
+end type
+type m_clasificaciondeproyectos from menu within m_catalogos
+end type
+type m_fases from menu within m_catalogos
+end type
+type m_procesos from menu within m_catalogos
+end type
+type m_actividades from menu within m_catalogos
+end type
+type m_tiposdeproyectos from menu within m_catalogos
+end type
+type m_tiposdeobra from menu within m_catalogos
+end type
+type m_tiposdeprograma from menu within m_catalogos
+end type
+type m_tiposdefinanciamiento from menu within m_catalogos
+end type
+type m_entidadesdefinanciamiento from menu within m_catalogos
+end type
+type m_estadosdeproyectos from menu within m_catalogos
+end type
+type m_situacionesdeproyectos from menu within m_catalogos
+end type
+type m_tiposdecomponentesfisicos from menu within m_catalogos
+end type
+type m_tipoentregables from menu within m_catalogos
+end type
+type m_4 from menu within m_catalogos
+end type
+type m_unidadesformuladoras from menu within m_catalogos
+end type
+type m_areasformuladoras from menu within m_catalogos
+end type
+type m_proveedores from menu within m_catalogos
+end type
+type m_roles from menu within m_catalogos
+end type
+type m_recursos from menu within m_catalogos
+end type
+type m_normaspriorizacion from menu within m_catalogos
+end type
+type m_5 from menu within m_catalogos
+end type
+type m_tiposdedocumentosadm from menu within m_catalogos
+end type
+type m_parametrostiposdocsadm from menu within m_catalogos
+end type
+type m_catalogos from menu within m_configuraciones
+m_clasificaciondeproyectos m_clasificaciondeproyectos
+m_fases m_fases
+m_procesos m_procesos
+m_actividades m_actividades
+m_tiposdeproyectos m_tiposdeproyectos
+m_tiposdeobra m_tiposdeobra
+m_tiposdeprograma m_tiposdeprograma
+m_tiposdefinanciamiento m_tiposdefinanciamiento
+m_entidadesdefinanciamiento m_entidadesdefinanciamiento
+m_estadosdeproyectos m_estadosdeproyectos
+m_situacionesdeproyectos m_situacionesdeproyectos
+m_tiposdecomponentesfisicos m_tiposdecomponentesfisicos
+m_tipoentregables m_tipoentregables
+m_4 m_4
+m_unidadesformuladoras m_unidadesformuladoras
+m_areasformuladoras m_areasformuladoras
+m_proveedores m_proveedores
+m_roles m_roles
+m_recursos m_recursos
+m_normaspriorizacion m_normaspriorizacion
+m_5 m_5
+m_tiposdedocumentosadm m_tiposdedocumentosadm
+m_parametrostiposdocsadm m_parametrostiposdocsadm
+end type
+type m_plantillas from menu within m_configuraciones
+end type
+type m_conceptosdeingresosyegresos from menu within m_plantillas
+end type
+type m_estructuradecostos from menu within m_plantillas
+end type
+type m_documentosadministrativos from menu within m_plantillas
+end type
+type m_plantillas from menu within m_configuraciones
+m_conceptosdeingresosyegresos m_conceptosdeingresosyegresos
+m_estructuradecostos m_estructuradecostos
+m_documentosadministrativos m_documentosadministrativos
+end type
+type m_parametros from menu within m_configuraciones
+end type
+type m_actividadesxsituacion from menu within m_configuraciones
+end type
+type m_entregablesxactividad from menu within m_configuraciones
+end type
+type m_responsablesxactividad from menu within m_configuraciones
+end type
+type m_catalogosgenericos from menu within m_configuraciones
+end type
+type m_planoteca from menu within m_configuraciones
+end type
+type m_tipoobraterc from menu within m_planoteca
+end type
+type m_tipohabilterc from menu within m_planoteca
+end type
+type m_planoteca from menu within m_configuraciones
+m_tipoobraterc m_tipoobraterc
+m_tipohabilterc m_tipohabilterc
+end type
+type m_configuraciones from menu within m_principal
+m_catalogos m_catalogos
+m_plantillas m_plantillas
+m_parametros m_parametros
+m_actividadesxsituacion m_actividadesxsituacion
+m_entregablesxactividad m_entregablesxactividad
+m_responsablesxactividad m_responsablesxactividad
+m_catalogosgenericos m_catalogosgenericos
+m_planoteca m_planoteca
+end type
+type menu_epifi from menu within m_principal
+end type
+type m_periodopmo from menu within menu_epifi
+end type
+type m_aprobacionpmo from menu within menu_epifi
+end type
+type m_pmo from menu within menu_epifi
+end type
+type m_programaciondeinversiones from menu within menu_epifi
+end type
+type m_programacionderesultadosfisicos from menu within menu_epifi
+end type
+type m_programaciondedesembolsos from menu within menu_epifi
+end type
+type menu_epifi from menu within m_principal
+m_periodopmo m_periodopmo
+m_aprobacionpmo m_aprobacionpmo
+m_pmo m_pmo
+m_programaciondeinversiones m_programaciondeinversiones
+m_programacionderesultadosfisicos m_programacionderesultadosfisicos
+m_programaciondedesembolsos m_programaciondedesembolsos
+end type
+type menu_gpo from menu within m_principal
+end type
+type m_proyectos from menu within menu_gpo
+end type
+type m_registrodeproyectos from menu within m_proyectos
+end type
+type m_datosxfase from menu within m_proyectos
+end type
+type m_detalledeetapas from menu within m_proyectos
+end type
+type m_detallederecursos from menu within m_proyectos
+end type
+type m_detallededistritosysectores from menu within m_proyectos
+end type
+type m_detalledeactividades from menu within m_proyectos
+end type
+type m_detalledefinanciamiento from menu within m_proyectos
+end type
+type m_detalledeegresoseingresos from menu within m_proyectos
+end type
+type m_detalledesituacionyavance from menu within m_proyectos
+end type
+type m_detalletecnicodelproyecto from menu within m_proyectos
+end type
+type m_detalledeestados from menu within m_proyectos
+end type
+type m_detallederiesgosdeproyectos from menu within m_proyectos
+end type
+type m_detalleentregablexactividad from menu within m_proyectos
+end type
+type m_proyectos from menu within menu_gpo
+m_registrodeproyectos m_registrodeproyectos
+m_datosxfase m_datosxfase
+m_detalledeetapas m_detalledeetapas
+m_detallederecursos m_detallederecursos
+m_detallededistritosysectores m_detallededistritosysectores
+m_detalledeactividades m_detalledeactividades
+m_detalledefinanciamiento m_detalledefinanciamiento
+m_detalledeegresoseingresos m_detalledeegresoseingresos
+m_detalledesituacionyavance m_detalledesituacionyavance
+m_detalletecnicodelproyecto m_detalletecnicodelproyecto
+m_detalledeestados m_detalledeestados
+m_detallederiesgosdeproyectos m_detallederiesgosdeproyectos
+m_detalleentregablexactividad m_detalleentregablexactividad
+end type
+type m_seguimiento from menu within menu_gpo
+end type
+type m_seguimientodeproyectos from menu within m_seguimiento
+end type
+type m_tracking from menu within m_seguimiento
+end type
+type m_controldeentregables from menu within m_seguimiento
+end type
+type m_detallederesumenejecutivo from menu within m_seguimiento
+end type
+type m_detallederesumenejecutivoespecifico from menu within m_seguimiento
+end type
+type m_seguimiento from menu within menu_gpo
+m_seguimientodeproyectos m_seguimientodeproyectos
+m_tracking m_tracking
+m_controldeentregables m_controldeentregables
+m_detallederesumenejecutivo m_detallederesumenejecutivo
+m_detallederesumenejecutivoespecifico m_detallederesumenejecutivoespecifico
+end type
+type m_convenios from menu within menu_gpo
+end type
+type m_desembolsosdeconvenios from menu within menu_gpo
+end type
+type m_contrataciones from menu within menu_gpo
+end type
+type m_documentosdecomunicacion from menu within menu_gpo
+end type
+type m_controldedocumentosadjuntos from menu within menu_gpo
+end type
+type m_gp_obrasterc from menu within menu_gpo
+end type
+type m_gp_reg_obrasterc from menu within m_gp_obrasterc
+end type
+type m_gp_obrasterc from menu within menu_gpo
+m_gp_reg_obrasterc m_gp_reg_obrasterc
+end type
+type menu_gpo from menu within m_principal
+m_proyectos m_proyectos
+m_seguimiento m_seguimiento
+m_convenios m_convenios
+m_desembolsosdeconvenios m_desembolsosdeconvenios
+m_contrataciones m_contrataciones
+m_documentosdecomunicacion m_documentosdecomunicacion
+m_controldedocumentosadjuntos m_controldedocumentosadjuntos
+m_gp_obrasterc m_gp_obrasterc
+end type
+type menu_elc from menu within m_principal
+end type
+type m_edim from menu within menu_elc
+end type
+type m_pcmntodeseleccion from menu within menu_elc
+end type
+type m_ejecucioncontractual from menu within menu_elc
+end type
+type m_fiscalizacion from menu within menu_elc
+end type
+type m_absoluciondecontroversias from menu within menu_elc
+end type
+type m_reporteseinformes from menu within menu_elc
+end type
+type m_catalogoselc from menu within menu_elc
+end type
+type menu_elc from menu within m_principal
+m_edim m_edim
+m_pcmntodeseleccion m_pcmntodeseleccion
+m_ejecucioncontractual m_ejecucioncontractual
+m_fiscalizacion m_fiscalizacion
+m_absoluciondecontroversias m_absoluciondecontroversias
+m_reporteseinformes m_reporteseinformes
+m_catalogoselc m_catalogoselc
+end type
+type menu_reportes from menu within m_principal
+end type
+type m_carteradeproyectosporetapa from menu within menu_reportes
+end type
+type m_presupuestoporetapayequipo from menu within menu_reportes
+end type
+type m_carteradeproyectosresumen from menu within menu_reportes
+end type
+type m_programacionmultianualdepresupuesto from menu within menu_reportes
+end type
+type m_pspuestoporfuentesdefinanciamiento from menu within menu_reportes
+end type
+type m_proyectosporcoordinador from menu within menu_reportes
+end type
+type m_procesosdecontratacion from menu within menu_reportes
+end type
+type m_informedetresgeneraciones from menu within menu_reportes
+end type
+type m_metasfisicas from menu within menu_reportes
+end type
+type m_situaciondeconveniosconmvcs from menu within menu_reportes
+end type
+type m_desembolsosdeconveniosconmvcs from menu within menu_reportes
+end type
+type m_cumplimientodefonafe from menu within menu_reportes
+end type
+type m_pmodelasunass from menu within menu_reportes
+end type
+type m_informesituacionaldeconveniosconmvcs from menu within menu_reportes
+end type
+type m_informeresumenejecutivo from menu within menu_reportes
+end type
+type m_reportespersonalizados from menu within menu_reportes
+end type
+type m_reportepersonalizadox from menu within m_reportespersonalizados
+end type
+type m_dd from menu within m_reportespersonalizados
+end type
+type m_reportedinámicopredefinidos from menu within m_reportespersonalizados
+end type
+type m_reportespersonalizados from menu within menu_reportes
+m_reportepersonalizadox m_reportepersonalizadox
+m_dd m_dd
+m_reportedinámicopredefinidos m_reportedinámicopredefinidos
+end type
+type m_reportefichasunass from menu within menu_reportes
+end type
+type m_avancefisicovsavancefinancieroejecutado from menu within menu_reportes
+end type
+type m_informegestionproyectomensual from menu within menu_reportes
+end type
+type menu_reportes from menu within m_principal
+m_carteradeproyectosporetapa m_carteradeproyectosporetapa
+m_presupuestoporetapayequipo m_presupuestoporetapayequipo
+m_carteradeproyectosresumen m_carteradeproyectosresumen
+m_programacionmultianualdepresupuesto m_programacionmultianualdepresupuesto
+m_pspuestoporfuentesdefinanciamiento m_pspuestoporfuentesdefinanciamiento
+m_proyectosporcoordinador m_proyectosporcoordinador
+m_procesosdecontratacion m_procesosdecontratacion
+m_informedetresgeneraciones m_informedetresgeneraciones
+m_metasfisicas m_metasfisicas
+m_situaciondeconveniosconmvcs m_situaciondeconveniosconmvcs
+m_desembolsosdeconveniosconmvcs m_desembolsosdeconveniosconmvcs
+m_cumplimientodefonafe m_cumplimientodefonafe
+m_pmodelasunass m_pmodelasunass
+m_informesituacionaldeconveniosconmvcs m_informesituacionaldeconveniosconmvcs
+m_informeresumenejecutivo m_informeresumenejecutivo
+m_reportespersonalizados m_reportespersonalizados
+m_reportefichasunass m_reportefichasunass
+m_avancefisicovsavancefinancieroejecutado m_avancefisicovsavancefinancieroejecutado
+m_informegestionproyectomensual m_informegestionproyectomensual
+end type
+type m_sccm from menu within m_principal
+end type
+type m_mantenimientodemateriales from menu within m_sccm
+end type
+type m_lineadeproducto from menu within m_mantenimientodemateriales
+end type
+type m_ensayosccm from menu within m_mantenimientodemateriales
+end type
+type m_productosccm from menu within m_mantenimientodemateriales
+end type
+type m_empresasccm from menu within m_mantenimientodemateriales
+end type
+type m_lotesccm from menu within m_mantenimientodemateriales
+end type
+type m_mantenimientodemateriales from menu within m_sccm
+m_lineadeproducto m_lineadeproducto
+m_ensayosccm m_ensayosccm
+m_productosccm m_productosccm
+m_empresasccm m_empresasccm
+m_lotesccm m_lotesccm
+end type
+type m_reportessccm from menu within m_sccm
+end type
+type m_stockdelotes from menu within m_reportessccm
+end type
+type m_materialesentregadosporobra from menu within m_reportessccm
+end type
+type m_protocolodeensayosporobras from menu within m_reportessccm
+end type
+type m_reportessccm from menu within m_sccm
+m_stockdelotes m_stockdelotes
+m_materialesentregadosporobra m_materialesentregadosporobra
+m_protocolodeensayosporobras m_protocolodeensayosporobras
+end type
+type m_sccm from menu within m_principal
+m_mantenimientodemateriales m_mantenimientodemateriales
+m_reportessccm m_reportessccm
+end type
+type menu_seguridad from menu within m_principal
+end type
+type usuarios from menu within menu_seguridad
+end type
+type modulos from menu within menu_seguridad
+end type
+type perfiles from menu within menu_seguridad
+end type
+type accesos from menu within menu_seguridad
+end type
+type usuario-empresa from menu within menu_seguridad
+end type
+type cambioclave from menu within menu_seguridad
+end type
+type parametros-sistema from menu within menu_seguridad
+end type
+type m_2 from menu within menu_seguridad
+end type
+type empresas from menu within menu_seguridad
+end type
+type menu_seguridad from menu within m_principal
+usuarios usuarios
+modulos modulos
+perfiles perfiles
+accesos accesos
+usuario-empresa usuario-empresa
+cambioclave cambioclave
+parametros-sistema parametros-sistema
+m_2 m_2
+empresas empresas
+end type
+type m_herramientas from menu within m_principal
+end type
+type m_1 from menu within m_herramientas
+end type
+type m_configurarimpresora from menu within m_herramientas
+end type
+type m_blockdenotas from menu within m_herramientas
+end type
+type m_05 from menu within m_herramientas
+end type
+type ventanas from menu within m_herramientas
+end type
+type m_0 from menu within ventanas
+end type
+type m_horizontal from menu within ventanas
+end type
+type m_extendida from menu within ventanas
+end type
+type m_cascada from menu within ventanas
+end type
+type ventanas from menu within m_herramientas
+m_0 m_0
+m_horizontal m_horizontal
+m_extendida m_extendida
+m_cascada m_cascada
+end type
+type m_visorpowersoftreport from menu within m_herramientas
+end type
+type m_herramientas from menu within m_principal
+m_1 m_1
+m_configurarimpresora m_configurarimpresora
+m_blockdenotas m_blockdenotas
+m_05 m_05
+ventanas ventanas
+m_visorpowersoftreport m_visorpowersoftreport
+end type
+type m_ayuda from menu within m_principal
+end type
+type m_acercadelsistema from menu within m_ayuda
+end type
+type m_ayuda from menu within m_principal
+m_acercadelsistema m_acercadelsistema
+end type
+global type m_principal from menu
+menu_archivos menu_archivos
+m_configuraciones m_configuraciones
+menu_epifi menu_epifi
+menu_gpo menu_gpo
+menu_elc menu_elc
+menu_reportes menu_reportes
+m_sccm m_sccm
+menu_seguridad menu_seguridad
+m_herramientas m_herramientas
+m_ayuda m_ayuda
+end type
+end forward
+
+global type m_principal from menu
+menu_archivos menu_archivos
+m_configuraciones m_configuraciones
+menu_epifi menu_epifi
+menu_gpo menu_gpo
+menu_elc menu_elc
+menu_reportes menu_reportes
+m_sccm m_sccm
+menu_seguridad menu_seguridad
+m_herramientas m_herramientas
+m_ayuda m_ayuda
+end type
+global m_principal m_principal
+
+on m_principal.create
+m_principal=this
+call super::create
+this.text = "m_principal"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.fontpitch = variable!
+this.fontfamily = swiss!
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.menu_archivos=create menu_archivos
+this.m_configuraciones=create m_configuraciones
+this.menu_epifi=create menu_epifi
+this.menu_gpo=create menu_gpo
+this.menu_elc=create menu_elc
+this.menu_reportes=create menu_reportes
+this.m_sccm=create m_sccm
+this.menu_seguridad=create menu_seguridad
+this.m_herramientas=create m_herramientas
+this.m_ayuda=create m_ayuda
+this.Item[UpperBound(this.Item)+1]=this.menu_archivos
+this.Item[UpperBound(this.Item)+1]=this.m_configuraciones
+this.Item[UpperBound(this.Item)+1]=this.menu_epifi
+this.Item[UpperBound(this.Item)+1]=this.menu_gpo
+this.Item[UpperBound(this.Item)+1]=this.menu_elc
+this.Item[UpperBound(this.Item)+1]=this.menu_reportes
+this.Item[UpperBound(this.Item)+1]=this.m_sccm
+this.Item[UpperBound(this.Item)+1]=this.menu_seguridad
+this.Item[UpperBound(this.Item)+1]=this.m_herramientas
+this.Item[UpperBound(this.Item)+1]=this.m_ayuda
+end on
+
+on m_principal.destroy
+call super::destroy
+destroy(this.menu_archivos)
+destroy(this.m_configuraciones)
+destroy(this.menu_epifi)
+destroy(this.menu_gpo)
+destroy(this.menu_elc)
+destroy(this.menu_reportes)
+destroy(this.m_sccm)
+destroy(this.menu_seguridad)
+destroy(this.m_herramientas)
+destroy(this.m_ayuda)
+end on
+
+type menu_archivos from menu within m_principal
+asociados asociados
+sucursal sucursal
+contactos contactos
+m_3 m_3
+tipodcmtos tipodcmtos
+paises paises
+m_departamentos m_departamentos
+m_provincias m_provincias
+m_distritos m_distritos
+m_localidades m_localidades
+m_sectores m_sectores
+ubigeos ubigeos
+m_salir m_salir
+end type
+
+on menu_archivos.create
+call super::create
+this.text = "Archivos"
+this.default = true
+this.microhelp = "Menú de los Archivos Principales del Sistema"
+this.toolbaritemvisible = false
+this.toolbaritemorder = 1
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.asociados=create asociados
+this.sucursal=create sucursal
+this.contactos=create contactos
+this.m_3=create m_3
+this.tipodcmtos=create tipodcmtos
+this.paises=create paises
+this.m_departamentos=create m_departamentos
+this.m_provincias=create m_provincias
+this.m_distritos=create m_distritos
+this.m_localidades=create m_localidades
+this.m_sectores=create m_sectores
+this.ubigeos=create ubigeos
+this.m_salir=create m_salir
+this.Item[UpperBound(this.Item)+1]=this.asociados
+this.Item[UpperBound(this.Item)+1]=this.sucursal
+this.Item[UpperBound(this.Item)+1]=this.contactos
+this.Item[UpperBound(this.Item)+1]=this.m_3
+this.Item[UpperBound(this.Item)+1]=this.tipodcmtos
+this.Item[UpperBound(this.Item)+1]=this.paises
+this.Item[UpperBound(this.Item)+1]=this.m_departamentos
+this.Item[UpperBound(this.Item)+1]=this.m_provincias
+this.Item[UpperBound(this.Item)+1]=this.m_distritos
+this.Item[UpperBound(this.Item)+1]=this.m_localidades
+this.Item[UpperBound(this.Item)+1]=this.m_sectores
+this.Item[UpperBound(this.Item)+1]=this.ubigeos
+this.Item[UpperBound(this.Item)+1]=this.m_salir
+end on
+
+on menu_archivos.destroy
+call super::destroy
+destroy(this.asociados)
+destroy(this.sucursal)
+destroy(this.contactos)
+destroy(this.m_3)
+destroy(this.tipodcmtos)
+destroy(this.paises)
+destroy(this.m_departamentos)
+destroy(this.m_provincias)
+destroy(this.m_distritos)
+destroy(this.m_localidades)
+destroy(this.m_sectores)
+destroy(this.ubigeos)
+destroy(this.m_salir)
+end on
+
+type asociados from menu within menu_archivos
+end type
+
+event clicked;//OpenSheetwithparm(w_mnto_cliente,'asociados_02',ParentWindow,0,Original!)
+end event
+
+on asociados.create
+call super::create
+this.visible = false
+this.text = "Empresas"
+this.microhelp = "Actualiza Información de las Empresas Asociados y NO Asociados"
+this.toolbaritemvisible = false
+this.toolbaritemname = "imagenes\clientes.ico"
+this.toolbaritemtext = "Empresas"
+this.menuimage = "imagenes\clientes.ico"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on asociados.destroy
+call super::destroy
+end on
+
+type sucursal from menu within menu_archivos
+end type
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_sucursal,'sucursal_02',ParentWindow,0,Original!)
+end event
+
+on sucursal.create
+call super::create
+this.visible = false
+this.text = "Sucursales"
+this.microhelp = "Actualiza información de las sucursales de las Empresas"
+this.toolbaritemvisible = false
+this.toolbaritemname = "menu!"
+this.toolbaritemtext = "Sucursales"
+this.menuimage = "Menu!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on sucursal.destroy
+call super::destroy
+end on
+
+type contactos from menu within menu_archivos
+end type
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_contactos,'contactos_02',ParentWindow,0,Original!)
+end event
+
+on contactos.create
+call super::create
+this.visible = false
+this.text = "Contactos"
+this.microhelp = "Actualiza información de los Contactos"
+this.toolbaritemvisible = false
+this.menuimage = "Custom026!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on contactos.destroy
+call super::destroy
+end on
+
+type m_3 from menu within menu_archivos
+end type
+
+on m_3.create
+call super::create
+this.visible = false
+this.text = "-"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_3.destroy
+call super::destroy
+end on
+
+type tipodcmtos from menu within menu_archivos
+dcmtos-comercial dcmtos-comercial
+dcmtos-identidad dcmtos-identidad
+end type
+
+on tipodcmtos.create
+call super::create
+this.visible = false
+this.text = "Tipos de Documentos"
+this.microhelp = "Actualiza información de los Tipos de Documentos Comerciales y de Identidad"
+this.toolbaritemvisible = false
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.dcmtos-comercial=create dcmtos-comercial
+this.dcmtos-identidad=create dcmtos-identidad
+this.Item[UpperBound(this.Item)+1]=this.dcmtos-comercial
+this.Item[UpperBound(this.Item)+1]=this.dcmtos-identidad
+end on
+
+on tipodcmtos.destroy
+call super::destroy
+destroy(this.dcmtos-comercial)
+destroy(this.dcmtos-identidad)
+end on
+
+type dcmtos-comercial from menu within tipodcmtos
+end type
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_tipo_documento,'dcmtos-comercial_02',ParentWindow,0,Original!)
+end event
+
+on dcmtos-comercial.create
+call super::create
+this.visible = false
+this.text = "Comerciales"
+this.microhelp = "Actualiza Información de los Tipos de Documentos Comerciales"
+this.toolbaritemvisible = false
+this.menuimage = "CrossTab!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on dcmtos-comercial.destroy
+call super::destroy
+end on
+
+type dcmtos-identidad from menu within tipodcmtos
+end type
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_clase_documento,'dcmtos-identidad_02',ParentWindow,0,Original!)
+end event
+
+on dcmtos-identidad.create
+call super::create
+this.visible = false
+this.text = "De Identidad"
+this.microhelp = "Actualiza Información de los Tipos de Documentos de Identidad"
+this.toolbaritemvisible = false
+this.menuimage = "WinLogo!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on dcmtos-identidad.destroy
+call super::destroy
+end on
+
+type paises from menu within menu_archivos
+end type
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_pais,'paises_02',ParentWindow,0,Original!)
+end event
+
+on paises.create
+call super::create
+this.visible = false
+this.text = "Paises"
+this.microhelp = "Actualiza Información de los Paises"
+this.toolbaritemvisible = false
+this.menuimage = "Custom046!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on paises.destroy
+call super::destroy
+end on
+
+type m_departamentos from menu within menu_archivos
+end type
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_tipo_servicio,'tiposervicio_02',ParentWindow,0,Original!)
+end event
+
+on m_departamentos.create
+call super::create
+this.visible = false
+this.text = "Departamentos"
+this.microhelp = "Departamentos"
+this.toolbaritemvisible = false
+this.menuimage = "Custom023!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_departamentos.destroy
+call super::destroy
+end on
+
+type m_provincias from menu within menu_archivos
+end type
+
+on m_provincias.create
+call super::create
+this.visible = false
+this.text = "Provincias"
+this.microhelp = "Provincias"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_provincias.destroy
+call super::destroy
+end on
+
+type m_distritos from menu within menu_archivos
+end type
+
+on m_distritos.create
+call super::create
+this.visible = false
+this.text = "Distritos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_distritos.destroy
+call super::destroy
+end on
+
+type m_localidades from menu within menu_archivos
+end type
+
+on m_localidades.create
+call super::create
+this.visible = false
+this.text = "Localidades"
+this.microhelp = "Localidades"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_localidades.destroy
+call super::destroy
+end on
+
+type m_sectores from menu within menu_archivos
+end type
+
+on m_sectores.create
+call super::create
+this.visible = false
+this.text = "Sectores"
+this.microhelp = "Sectores"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_sectores.destroy
+call super::destroy
+end on
+
+type ubigeos from menu within menu_archivos
+end type
+
+event clicked;OpenSheetwithparm(w_con_ubigeo,'ubigeos_02M',ParentWindow,0,Original!)
+end event
+
+on ubigeos.create
+call super::create
+this.visible = false
+this.text = "Ubicación Geográfica"
+this.microhelp = "Muestra datos de los códigos de UBIGEO"
+this.toolbaritemvisible = false
+this.menuimage = "Custom042!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on ubigeos.destroy
+call super::destroy
+end on
+
+type m_salir from menu within menu_archivos
+end type
+
+event clicked;Close (w_principal)
+end event
+
+on m_salir.create
+call super::create
+this.text = "Salir"
+this.microhelp = "Salir del sistema"
+this.toolbaritemname = "imagenes\salir.png"
+this.toolbaritemtext = "Salir del Sistema"
+this.toolbaritemorder = 20
+this.menuimage = "imagenes\salir.ico"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_salir.destroy
+call super::destroy
+end on
+
+type m_configuraciones from menu within m_principal
+m_catalogos m_catalogos
+m_plantillas m_plantillas
+m_parametros m_parametros
+m_actividadesxsituacion m_actividadesxsituacion
+m_entregablesxactividad m_entregablesxactividad
+m_responsablesxactividad m_responsablesxactividad
+m_catalogosgenericos m_catalogosgenericos
+m_planoteca m_planoteca
+end type
+
+on m_configuraciones.create
+call super::create
+this.visible = false
+this.text = "Configuraciones"
+this.microhelp = "Configuraciones"
+this.toolbaritemvisible = false
+this.toolbaritemorder = 2
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Configuración"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_catalogos=create m_catalogos
+this.m_plantillas=create m_plantillas
+this.m_parametros=create m_parametros
+this.m_actividadesxsituacion=create m_actividadesxsituacion
+this.m_entregablesxactividad=create m_entregablesxactividad
+this.m_responsablesxactividad=create m_responsablesxactividad
+this.m_catalogosgenericos=create m_catalogosgenericos
+this.m_planoteca=create m_planoteca
+this.Item[UpperBound(this.Item)+1]=this.m_catalogos
+this.Item[UpperBound(this.Item)+1]=this.m_plantillas
+this.Item[UpperBound(this.Item)+1]=this.m_parametros
+this.Item[UpperBound(this.Item)+1]=this.m_actividadesxsituacion
+this.Item[UpperBound(this.Item)+1]=this.m_entregablesxactividad
+this.Item[UpperBound(this.Item)+1]=this.m_responsablesxactividad
+this.Item[UpperBound(this.Item)+1]=this.m_catalogosgenericos
+this.Item[UpperBound(this.Item)+1]=this.m_planoteca
+end on
+
+on m_configuraciones.destroy
+call super::destroy
+destroy(this.m_catalogos)
+destroy(this.m_plantillas)
+destroy(this.m_parametros)
+destroy(this.m_actividadesxsituacion)
+destroy(this.m_entregablesxactividad)
+destroy(this.m_responsablesxactividad)
+destroy(this.m_catalogosgenericos)
+destroy(this.m_planoteca)
+end on
+
+type m_catalogos from menu within m_configuraciones
+m_clasificaciondeproyectos m_clasificaciondeproyectos
+m_fases m_fases
+m_procesos m_procesos
+m_actividades m_actividades
+m_tiposdeproyectos m_tiposdeproyectos
+m_tiposdeobra m_tiposdeobra
+m_tiposdeprograma m_tiposdeprograma
+m_tiposdefinanciamiento m_tiposdefinanciamiento
+m_entidadesdefinanciamiento m_entidadesdefinanciamiento
+m_estadosdeproyectos m_estadosdeproyectos
+m_situacionesdeproyectos m_situacionesdeproyectos
+m_tiposdecomponentesfisicos m_tiposdecomponentesfisicos
+m_tipoentregables m_tipoentregables
+m_4 m_4
+m_unidadesformuladoras m_unidadesformuladoras
+m_areasformuladoras m_areasformuladoras
+m_proveedores m_proveedores
+m_roles m_roles
+m_recursos m_recursos
+m_normaspriorizacion m_normaspriorizacion
+m_5 m_5
+m_tiposdedocumentosadm m_tiposdedocumentosadm
+m_parametrostiposdocsadm m_parametrostiposdocsadm
+end type
+
+on m_catalogos.create
+call super::create
+this.text = "Catálogos"
+this.microhelp = "Catálogos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Catálogos"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_clasificaciondeproyectos=create m_clasificaciondeproyectos
+this.m_fases=create m_fases
+this.m_procesos=create m_procesos
+this.m_actividades=create m_actividades
+this.m_tiposdeproyectos=create m_tiposdeproyectos
+this.m_tiposdeobra=create m_tiposdeobra
+this.m_tiposdeprograma=create m_tiposdeprograma
+this.m_tiposdefinanciamiento=create m_tiposdefinanciamiento
+this.m_entidadesdefinanciamiento=create m_entidadesdefinanciamiento
+this.m_estadosdeproyectos=create m_estadosdeproyectos
+this.m_situacionesdeproyectos=create m_situacionesdeproyectos
+this.m_tiposdecomponentesfisicos=create m_tiposdecomponentesfisicos
+this.m_tipoentregables=create m_tipoentregables
+this.m_4=create m_4
+this.m_unidadesformuladoras=create m_unidadesformuladoras
+this.m_areasformuladoras=create m_areasformuladoras
+this.m_proveedores=create m_proveedores
+this.m_roles=create m_roles
+this.m_recursos=create m_recursos
+this.m_normaspriorizacion=create m_normaspriorizacion
+this.m_5=create m_5
+this.m_tiposdedocumentosadm=create m_tiposdedocumentosadm
+this.m_parametrostiposdocsadm=create m_parametrostiposdocsadm
+this.Item[UpperBound(this.Item)+1]=this.m_clasificaciondeproyectos
+this.Item[UpperBound(this.Item)+1]=this.m_fases
+this.Item[UpperBound(this.Item)+1]=this.m_procesos
+this.Item[UpperBound(this.Item)+1]=this.m_actividades
+this.Item[UpperBound(this.Item)+1]=this.m_tiposdeproyectos
+this.Item[UpperBound(this.Item)+1]=this.m_tiposdeobra
+this.Item[UpperBound(this.Item)+1]=this.m_tiposdeprograma
+this.Item[UpperBound(this.Item)+1]=this.m_tiposdefinanciamiento
+this.Item[UpperBound(this.Item)+1]=this.m_entidadesdefinanciamiento
+this.Item[UpperBound(this.Item)+1]=this.m_estadosdeproyectos
+this.Item[UpperBound(this.Item)+1]=this.m_situacionesdeproyectos
+this.Item[UpperBound(this.Item)+1]=this.m_tiposdecomponentesfisicos
+this.Item[UpperBound(this.Item)+1]=this.m_tipoentregables
+this.Item[UpperBound(this.Item)+1]=this.m_4
+this.Item[UpperBound(this.Item)+1]=this.m_unidadesformuladoras
+this.Item[UpperBound(this.Item)+1]=this.m_areasformuladoras
+this.Item[UpperBound(this.Item)+1]=this.m_proveedores
+this.Item[UpperBound(this.Item)+1]=this.m_roles
+this.Item[UpperBound(this.Item)+1]=this.m_recursos
+this.Item[UpperBound(this.Item)+1]=this.m_normaspriorizacion
+this.Item[UpperBound(this.Item)+1]=this.m_5
+this.Item[UpperBound(this.Item)+1]=this.m_tiposdedocumentosadm
+this.Item[UpperBound(this.Item)+1]=this.m_parametrostiposdocsadm
+end on
+
+on m_catalogos.destroy
+call super::destroy
+destroy(this.m_clasificaciondeproyectos)
+destroy(this.m_fases)
+destroy(this.m_procesos)
+destroy(this.m_actividades)
+destroy(this.m_tiposdeproyectos)
+destroy(this.m_tiposdeobra)
+destroy(this.m_tiposdeprograma)
+destroy(this.m_tiposdefinanciamiento)
+destroy(this.m_entidadesdefinanciamiento)
+destroy(this.m_estadosdeproyectos)
+destroy(this.m_situacionesdeproyectos)
+destroy(this.m_tiposdecomponentesfisicos)
+destroy(this.m_tipoentregables)
+destroy(this.m_4)
+destroy(this.m_unidadesformuladoras)
+destroy(this.m_areasformuladoras)
+destroy(this.m_proveedores)
+destroy(this.m_roles)
+destroy(this.m_recursos)
+destroy(this.m_normaspriorizacion)
+destroy(this.m_5)
+destroy(this.m_tiposdedocumentosadm)
+destroy(this.m_parametrostiposdocsadm)
+end on
+
+type m_clasificaciondeproyectos from menu within m_catalogos
+end type
+
+on m_clasificaciondeproyectos.create
+call super::create
+this.text = "Tipos de Sistemas de Inversión"
+this.microhelp = "Tipos de Sistemas de Inversión"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_clasificaciondeproyectos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_claseproyecto,'m_clasificaciondeproyectos',ParentWindow,0,Original!)
+end event
+
+type m_fases from menu within m_catalogos
+end type
+
+on m_fases.create
+call super::create
+this.text = "Fases"
+this.microhelp = "Fases"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_fases.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_faseproyecto,'m_fases',ParentWindow,0,Original!)
+end event
+
+type m_procesos from menu within m_catalogos
+end type
+
+on m_procesos.create
+call super::create
+this.text = "Etapas"
+this.microhelp = "Etapas"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_procesos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_procesoproyecto,'m_procesos',ParentWindow,0,Original!)
+
+
+end event
+
+type m_actividades from menu within m_catalogos
+end type
+
+on m_actividades.create
+call super::create
+this.text = "Actividades"
+this.microhelp = "Actividades"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_actividades.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_actividadproyecto,'m_actividades',ParentWindow,0,Original!)
+end event
+
+type m_tiposdeproyectos from menu within m_catalogos
+end type
+
+on m_tiposdeproyectos.create
+call super::create
+this.text = "Tipos de Proyectos"
+this.microhelp = "Tipos de Proyectos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_tiposdeproyectos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_tipoproyecto,'m_tiposdeproyectos',ParentWindow,0,Original!)
+end event
+
+type m_tiposdeobra from menu within m_catalogos
+end type
+
+on m_tiposdeobra.create
+call super::create
+this.text = "Tipos de Obra"
+this.microhelp = "Tipos de Obra"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_tiposdeobra.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_tipoobra,'m_tiposdeobra',ParentWindow,0,Original!)
+end event
+
+type m_tiposdeprograma from menu within m_catalogos
+end type
+
+on m_tiposdeprograma.create
+call super::create
+this.text = "Tipos de Programa"
+this.microhelp = "Tipos de Programa"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_tiposdeprograma.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_tipoprogramainv,'m_tiposdeprograma',ParentWindow,0,Original!)
+end event
+
+type m_tiposdefinanciamiento from menu within m_catalogos
+end type
+
+on m_tiposdefinanciamiento.create
+call super::create
+this.text = "Tipos de Financiamiento"
+this.microhelp = "Tipos de Financiamiento"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_tiposdefinanciamiento.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_tipofinanciamiento,'m_tiposdefinanciamiento',ParentWindow,0,Original!)
+end event
+
+type m_entidadesdefinanciamiento from menu within m_catalogos
+end type
+
+on m_entidadesdefinanciamiento.create
+call super::create
+this.text = "Entidades de Financiamiento"
+this.microhelp = "Entidades de Financiamiento"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_entidadesdefinanciamiento.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_entidadfinanciamiento,'m_entidadesdefinanciamiento',ParentWindow,0,Original!)
+end event
+
+type m_estadosdeproyectos from menu within m_catalogos
+end type
+
+on m_estadosdeproyectos.create
+call super::create
+this.text = "Estados de Proyectos"
+this.microhelp = "Estados de Proyectos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_estadosdeproyectos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_estadoproyecto,'m_estadosdeproyectos',ParentWindow,0,Original!)
+end event
+
+type m_situacionesdeproyectos from menu within m_catalogos
+end type
+
+on m_situacionesdeproyectos.create
+call super::create
+this.text = "Situaciones de Proyectos"
+this.microhelp = "Situaciones de Proyectos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_situacionesdeproyectos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_situacionesproyecto,'m_situacionesdeproyectos',ParentWindow,0,Original!)
+end event
+
+type m_tiposdecomponentesfisicos from menu within m_catalogos
+end type
+
+on m_tiposdecomponentesfisicos.create
+call super::create
+this.text = "Tipos de Componentes Físicos"
+this.microhelp = "Tipos de Componentes Físicos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_tiposdecomponentesfisicos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_tipocomponentefisico,'m_tiposdecomponentesfisicos',ParentWindow,0,Original!)
+end event
+
+type m_tipoentregables from menu within m_catalogos
+end type
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_tipoentregaproy,'m_tipoentregables',ParentWindow,0,Original!)
+end event
+
+on m_tipoentregables.create
+call super::create
+this.text = "Tipos de Entregables"
+this.microhelp = "Tipos de Entregables"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_tipoentregables.destroy
+call super::destroy
+end on
+
+type m_4 from menu within m_catalogos
+end type
+
+on m_4.create
+call super::create
+this.text = "-"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_4.destroy
+call super::destroy
+end on
+
+type m_unidadesformuladoras from menu within m_catalogos
+end type
+
+on m_unidadesformuladoras.create
+call super::create
+this.text = "Entidades"
+this.microhelp = "Entidades"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_unidadesformuladoras.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_entidades,'m_unidadesformuladoras',ParentWindow,0,Original!)
+
+
+end event
+
+type m_areasformuladoras from menu within m_catalogos
+end type
+
+on m_areasformuladoras.create
+call super::create
+this.text = "Unidades"
+this.microhelp = "Unidades"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_areasformuladoras.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_unidades,'m_areasformuladoras',ParentWindow,0,Original!)
+end event
+
+type m_proveedores from menu within m_catalogos
+end type
+
+on m_proveedores.create
+call super::create
+this.text = "Proveedores"
+this.microhelp = "Proveedores"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_proveedores.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_proveedores,'m_proveedores',ParentWindow,0,Original!)
+end event
+
+type m_roles from menu within m_catalogos
+end type
+
+on m_roles.create
+call super::create
+this.text = "Roles"
+this.microhelp = "Roles"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_roles.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_roles,'m_roles',ParentWindow,0,Original!)
+end event
+
+type m_recursos from menu within m_catalogos
+end type
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_recursos,'m_recursos',ParentWindow,0,Original!)
+end event
+
+on m_recursos.create
+call super::create
+this.text = "Recursos"
+this.microhelp = "Recursos (Consultores, Supervisores / Coordinadores, etc.)"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_recursos.destroy
+call super::destroy
+end on
+
+type m_normaspriorizacion from menu within m_catalogos
+end type
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_normprioriza,'m_normaspriorizacion',ParentWindow,0,Original!)
+end event
+
+on m_normaspriorizacion.create
+call super::create
+this.text = "Normas de Priorización"
+this.microhelp = "Normas de Priorización"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_normaspriorizacion.destroy
+call super::destroy
+end on
+
+type m_5 from menu within m_catalogos
+end type
+
+on m_5.create
+call super::create
+this.text = "-"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_5.destroy
+call super::destroy
+end on
+
+type m_tiposdedocumentosadm from menu within m_catalogos
+end type
+
+on m_tiposdedocumentosadm.create
+call super::create
+this.text = "Tipos de Documentos Adm."
+this.microhelp = "Tipos de Documentos Adm."
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_tiposdedocumentosadm.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_tipodoccomun,'m_tiposdedocumentosadm',ParentWindow,0,Original!)
+end event
+
+type m_parametrostiposdocsadm from menu within m_catalogos
+end type
+
+on m_parametrostiposdocsadm.create
+call super::create
+this.text = "Parámetros Tipos Docs. Adm."
+this.microhelp = "Parámetros Tipos Docs. Adm."
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_parametrostiposdocsadm.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_paramxtdcya,'m_parametrostiposdocsadm',ParentWindow,0,Original!)
+
+end event
+
+type m_plantillas from menu within m_configuraciones
+m_conceptosdeingresosyegresos m_conceptosdeingresosyegresos
+m_estructuradecostos m_estructuradecostos
+m_documentosadministrativos m_documentosadministrativos
+end type
+
+on m_plantillas.create
+call super::create
+this.text = "Plantillas"
+this.microhelp = "Plantillas"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Plantillas"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_conceptosdeingresosyegresos=create m_conceptosdeingresosyegresos
+this.m_estructuradecostos=create m_estructuradecostos
+this.m_documentosadministrativos=create m_documentosadministrativos
+this.Item[UpperBound(this.Item)+1]=this.m_conceptosdeingresosyegresos
+this.Item[UpperBound(this.Item)+1]=this.m_estructuradecostos
+this.Item[UpperBound(this.Item)+1]=this.m_documentosadministrativos
+end on
+
+on m_plantillas.destroy
+call super::destroy
+destroy(this.m_conceptosdeingresosyegresos)
+destroy(this.m_estructuradecostos)
+destroy(this.m_documentosadministrativos)
+end on
+
+type m_conceptosdeingresosyegresos from menu within m_plantillas
+end type
+
+on m_conceptosdeingresosyegresos.create
+call super::create
+this.text = "Conceptos de Ingresos y Egresos"
+this.microhelp = "Conceptos de Ingresos y Egresos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_conceptosdeingresosyegresos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_conceptoineg,'m_conceptosdeingresosyegresos',ParentWindow,0,Original!)
+end event
+
+type m_estructuradecostos from menu within m_plantillas
+end type
+
+on m_estructuradecostos.create
+call super::create
+this.text = "Estructura de Costos"
+this.microhelp = "Estructura de Costos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_estructuradecostos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_pestrcostos,'m_estructuradecostos',ParentWindow,0,Original!)
+end event
+
+type m_documentosadministrativos from menu within m_plantillas
+end type
+
+on m_documentosadministrativos.create
+call super::create
+this.text = "Documentos Administrativos"
+this.microhelp = "Documentos Administrativos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_documentosadministrativos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_plantillatdc,'m_documentosadministrativos',ParentWindow,0,Original!)
+end event
+
+type m_parametros from menu within m_configuraciones
+end type
+
+on m_parametros.create
+call super::create
+this.text = "Parámetros"
+this.microhelp = "Parámetros"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_parametros.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_parametros,'m_parametros',ParentWindow,0,Original!)
+end event
+
+type m_actividadesxsituacion from menu within m_configuraciones
+end type
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_edt_activxsituac,'m_actividadesxsituacion',ParentWindow,0,Original!)
+end event
+
+on m_actividadesxsituacion.create
+call super::create
+this.text = "Actividades x Situación"
+this.microhelp = "Actividades x Situación"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_actividadesxsituacion.destroy
+call super::destroy
+end on
+
+type m_entregablesxactividad from menu within m_configuraciones
+end type
+
+on m_entregablesxactividad.create
+call super::create
+this.text = "Entregables x Actividad"
+this.microhelp = "Entregables x Actividad"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_entregablesxactividad.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_entregablexa,'m_entregablesxactividad',ParentWindow,0,Original!)
+end event
+
+type m_responsablesxactividad from menu within m_configuraciones
+end type
+
+on m_responsablesxactividad.create
+call super::create
+this.text = "Responsables x Actividad"
+this.microhelp = "Responsables x Actividad"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_responsablesxactividad.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_respxactiv,'m_responsablesxactividad',ParentWindow,0,Original!)
+end event
+
+type m_catalogosgenericos from menu within m_configuraciones
+end type
+
+on m_catalogosgenericos.create
+call super::create
+this.visible = false
+this.text = "Catálogos Genéricos"
+this.microhelp = "Catálogos Genéricos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_catalogosgenericos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+//OpenSheetwithparm(w_mnto_parametros,'m_parametros',ParentWindow,0,Original!)
+end event
+
+type m_planoteca from menu within m_configuraciones
+m_tipoobraterc m_tipoobraterc
+m_tipohabilterc m_tipohabilterc
+end type
+
+on m_planoteca.create
+call super::create
+this.text = "Planoteca"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_tipoobraterc=create m_tipoobraterc
+this.m_tipohabilterc=create m_tipohabilterc
+this.Item[UpperBound(this.Item)+1]=this.m_tipoobraterc
+this.Item[UpperBound(this.Item)+1]=this.m_tipohabilterc
+end on
+
+on m_planoteca.destroy
+call super::destroy
+destroy(this.m_tipoobraterc)
+destroy(this.m_tipohabilterc)
+end on
+
+type m_tipoobraterc from menu within m_planoteca
+end type
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_tipoobra_tercero, 'm_tipoobraterc', ParentWindow, 0, Original!)
+end event
+
+on m_tipoobraterc.create
+call super::create
+this.text = "Tipos de Obra"
+this.microhelp = "Tipos de Obra"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_tipoobraterc.destroy
+call super::destroy
+end on
+
+type m_tipohabilterc from menu within m_planoteca
+end type
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_tipohabil_tercero, 'm_tipohabilterc', ParentWindow, 0, Original!)
+end event
+
+on m_tipohabilterc.create
+call super::create
+this.text = "Tipos de Habilitación"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_tipohabilterc.destroy
+call super::destroy
+end on
+
+type menu_epifi from menu within m_principal
+m_periodopmo m_periodopmo
+m_aprobacionpmo m_aprobacionpmo
+m_pmo m_pmo
+m_programaciondeinversiones m_programaciondeinversiones
+m_programacionderesultadosfisicos m_programacionderesultadosfisicos
+m_programaciondedesembolsos m_programaciondedesembolsos
+end type
+
+on menu_epifi.create
+call super::create
+this.tag = "Planeamiento de Proyectos"
+this.visible = false
+this.text = "Planeamiento de Proyectos"
+this.microhelp = "Planeamiento de Proyectos"
+this.toolbaritemvisible = false
+this.toolbaritemorder = 3
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Planear"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_periodopmo=create m_periodopmo
+this.m_aprobacionpmo=create m_aprobacionpmo
+this.m_pmo=create m_pmo
+this.m_programaciondeinversiones=create m_programaciondeinversiones
+this.m_programacionderesultadosfisicos=create m_programacionderesultadosfisicos
+this.m_programaciondedesembolsos=create m_programaciondedesembolsos
+this.Item[UpperBound(this.Item)+1]=this.m_periodopmo
+this.Item[UpperBound(this.Item)+1]=this.m_aprobacionpmo
+this.Item[UpperBound(this.Item)+1]=this.m_pmo
+this.Item[UpperBound(this.Item)+1]=this.m_programaciondeinversiones
+this.Item[UpperBound(this.Item)+1]=this.m_programacionderesultadosfisicos
+this.Item[UpperBound(this.Item)+1]=this.m_programaciondedesembolsos
+end on
+
+on menu_epifi.destroy
+call super::destroy
+destroy(this.m_periodopmo)
+destroy(this.m_aprobacionpmo)
+destroy(this.m_pmo)
+destroy(this.m_programaciondeinversiones)
+destroy(this.m_programacionderesultadosfisicos)
+destroy(this.m_programaciondedesembolsos)
+end on
+
+type m_periodopmo from menu within menu_epifi
+end type
+
+on m_periodopmo.create
+call super::create
+this.visible = false
+this.text = "Versión Programación"
+this.microhelp = "Versión Programación"
+this.toolbaritemvisible = false
+this.menuimage = "Options!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_periodopmo.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_pmo,'m_periodopmo',ParentWindow,0,Original!)
+end event
+
+type m_aprobacionpmo from menu within menu_epifi
+end type
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_aprobacpmo,'m_aprobacionpmo',ParentWindow,0,Original!)
+end event
+
+on m_aprobacionpmo.create
+call super::create
+this.visible = false
+this.text = "Aprobación PMO"
+this.microhelp = "Aprobación PMO"
+this.menuimage = "Custom038!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_aprobacionpmo.destroy
+call super::destroy
+end on
+
+type m_pmo from menu within menu_epifi
+end type
+
+on m_pmo.create
+call super::create
+this.visible = false
+this.text = "Seguimiento Programación"
+this.microhelp = "Seguimiento Programación"
+this.toolbaritemname = "createtable5!"
+this.toolbaritemtext = "Prog."
+this.toolbaritemorder = 3
+this.menuimage = "CreateTable5!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_pmo.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_seguipmo,'m_pmo',ParentWindow,0,Original!)
+end event
+
+type m_programaciondeinversiones from menu within menu_epifi
+end type
+
+on m_programaciondeinversiones.create
+call super::create
+this.visible = false
+this.text = "Programación de Inversiones"
+this.microhelp = "Programación de Inversiones"
+this.toolbaritemvisible = false
+this.menuimage = "Custom048!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_programaciondeinversiones.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+//OpenSheetwithparm(w_mnto_seguipmo,'m_programaciondeinversiones',ParentWindow,0,Original!)
+end event
+
+type m_programacionderesultadosfisicos from menu within menu_epifi
+end type
+
+on m_programacionderesultadosfisicos.create
+call super::create
+this.visible = false
+this.text = "Programación de Resultados Físicos"
+this.microhelp = "Programación de Resultados Físicos"
+this.toolbaritemvisible = false
+this.menuimage = "Tab1!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_programacionderesultadosfisicos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+//OpenSheetwithparm(w_mnto_seguipmo,'m_programacionderesultadosfisicos',ParentWindow,0,Original!)
+end event
+
+type m_programaciondedesembolsos from menu within menu_epifi
+end type
+
+on m_programaciondedesembolsos.create
+call super::create
+this.visible = false
+this.text = "Programación de Desembolsos"
+this.microhelp = "Programación de Desembolsos"
+this.toolbaritemvisible = false
+this.menuimage = "Tab2!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_programaciondedesembolsos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+//OpenSheetwithparm(w_mnto_seguipmo,'m_programaciondedesembolsos',ParentWindow,0,Original!)
+end event
+
+type menu_gpo from menu within m_principal
+m_proyectos m_proyectos
+m_seguimiento m_seguimiento
+m_convenios m_convenios
+m_desembolsosdeconvenios m_desembolsosdeconvenios
+m_contrataciones m_contrataciones
+m_documentosdecomunicacion m_documentosdecomunicacion
+m_controldedocumentosadjuntos m_controldedocumentosadjuntos
+m_gp_obrasterc m_gp_obrasterc
+end type
+
+on menu_gpo.create
+call super::create
+this.tag = "Gestión de Proyectos"
+this.visible = false
+this.text = "Gestión de Proyectos"
+this.microhelp = "Gestión de Proyectos"
+this.toolbaritemvisible = false
+this.toolbaritemorder = 4
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Gestión"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_proyectos=create m_proyectos
+this.m_seguimiento=create m_seguimiento
+this.m_convenios=create m_convenios
+this.m_desembolsosdeconvenios=create m_desembolsosdeconvenios
+this.m_contrataciones=create m_contrataciones
+this.m_documentosdecomunicacion=create m_documentosdecomunicacion
+this.m_controldedocumentosadjuntos=create m_controldedocumentosadjuntos
+this.m_gp_obrasterc=create m_gp_obrasterc
+this.Item[UpperBound(this.Item)+1]=this.m_proyectos
+this.Item[UpperBound(this.Item)+1]=this.m_seguimiento
+this.Item[UpperBound(this.Item)+1]=this.m_convenios
+this.Item[UpperBound(this.Item)+1]=this.m_desembolsosdeconvenios
+this.Item[UpperBound(this.Item)+1]=this.m_contrataciones
+this.Item[UpperBound(this.Item)+1]=this.m_documentosdecomunicacion
+this.Item[UpperBound(this.Item)+1]=this.m_controldedocumentosadjuntos
+this.Item[UpperBound(this.Item)+1]=this.m_gp_obrasterc
+end on
+
+on menu_gpo.destroy
+call super::destroy
+destroy(this.m_proyectos)
+destroy(this.m_seguimiento)
+destroy(this.m_convenios)
+destroy(this.m_desembolsosdeconvenios)
+destroy(this.m_contrataciones)
+destroy(this.m_documentosdecomunicacion)
+destroy(this.m_controldedocumentosadjuntos)
+destroy(this.m_gp_obrasterc)
+end on
+
+type m_proyectos from menu within menu_gpo
+m_registrodeproyectos m_registrodeproyectos
+m_datosxfase m_datosxfase
+m_detalledeetapas m_detalledeetapas
+m_detallederecursos m_detallederecursos
+m_detallededistritosysectores m_detallededistritosysectores
+m_detalledeactividades m_detalledeactividades
+m_detalledefinanciamiento m_detalledefinanciamiento
+m_detalledeegresoseingresos m_detalledeegresoseingresos
+m_detalledesituacionyavance m_detalledesituacionyavance
+m_detalletecnicodelproyecto m_detalletecnicodelproyecto
+m_detalledeestados m_detalledeestados
+m_detallederiesgosdeproyectos m_detallederiesgosdeproyectos
+m_detalleentregablexactividad m_detalleentregablexactividad
+end type
+
+on m_proyectos.create
+call super::create
+this.text = "Proyectos"
+this.microhelp = "Proyectos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Proyectos"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_registrodeproyectos=create m_registrodeproyectos
+this.m_datosxfase=create m_datosxfase
+this.m_detalledeetapas=create m_detalledeetapas
+this.m_detallederecursos=create m_detallederecursos
+this.m_detallededistritosysectores=create m_detallededistritosysectores
+this.m_detalledeactividades=create m_detalledeactividades
+this.m_detalledefinanciamiento=create m_detalledefinanciamiento
+this.m_detalledeegresoseingresos=create m_detalledeegresoseingresos
+this.m_detalledesituacionyavance=create m_detalledesituacionyavance
+this.m_detalletecnicodelproyecto=create m_detalletecnicodelproyecto
+this.m_detalledeestados=create m_detalledeestados
+this.m_detallederiesgosdeproyectos=create m_detallederiesgosdeproyectos
+this.m_detalleentregablexactividad=create m_detalleentregablexactividad
+this.Item[UpperBound(this.Item)+1]=this.m_registrodeproyectos
+this.Item[UpperBound(this.Item)+1]=this.m_datosxfase
+this.Item[UpperBound(this.Item)+1]=this.m_detalledeetapas
+this.Item[UpperBound(this.Item)+1]=this.m_detallederecursos
+this.Item[UpperBound(this.Item)+1]=this.m_detallededistritosysectores
+this.Item[UpperBound(this.Item)+1]=this.m_detalledeactividades
+this.Item[UpperBound(this.Item)+1]=this.m_detalledefinanciamiento
+this.Item[UpperBound(this.Item)+1]=this.m_detalledeegresoseingresos
+this.Item[UpperBound(this.Item)+1]=this.m_detalledesituacionyavance
+this.Item[UpperBound(this.Item)+1]=this.m_detalletecnicodelproyecto
+this.Item[UpperBound(this.Item)+1]=this.m_detalledeestados
+this.Item[UpperBound(this.Item)+1]=this.m_detallederiesgosdeproyectos
+this.Item[UpperBound(this.Item)+1]=this.m_detalleentregablexactividad
+end on
+
+on m_proyectos.destroy
+call super::destroy
+destroy(this.m_registrodeproyectos)
+destroy(this.m_datosxfase)
+destroy(this.m_detalledeetapas)
+destroy(this.m_detallederecursos)
+destroy(this.m_detallededistritosysectores)
+destroy(this.m_detalledeactividades)
+destroy(this.m_detalledefinanciamiento)
+destroy(this.m_detalledeegresoseingresos)
+destroy(this.m_detalledesituacionyavance)
+destroy(this.m_detalletecnicodelproyecto)
+destroy(this.m_detalledeestados)
+destroy(this.m_detallederiesgosdeproyectos)
+destroy(this.m_detalleentregablexactividad)
+end on
+
+type m_registrodeproyectos from menu within m_proyectos
+end type
+
+on m_registrodeproyectos.create
+call super::create
+this.text = "Registro de Proyectos"
+this.microhelp = "Registro de Proyectos"
+this.toolbaritemname = "custom069!"
+this.toolbaritemtext = "Proy."
+this.toolbaritemorder = 1
+this.menuimage = "Custom069!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_registrodeproyectos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_proyecto,'m_registrodeproyectos',ParentWindow,0,Original!)
+end event
+
+type m_datosxfase from menu within m_proyectos
+end type
+
+on m_datosxfase.create
+call super::create
+this.visible = false
+this.text = "Datos x Fase"
+this.enabled = false
+this.microhelp = "Datos x Fase"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_datosxfase.destroy
+call super::destroy
+end on
+
+type m_detalledeetapas from menu within m_proyectos
+end type
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_detetapas,'m_detalledeetapas',ParentWindow,0,Original!)
+
+end event
+
+on m_detalledeetapas.create
+call super::create
+this.text = "Detalle de Equipo"
+this.microhelp = "Detalle de Equipo"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detalledeetapas.destroy
+call super::destroy
+end on
+
+type m_detallederecursos from menu within m_proyectos
+end type
+
+on m_detallederecursos.create
+call super::create
+this.text = "Detalle de Recursos"
+this.microhelp = "Detalle de Recursos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detallederecursos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_detrecursos,'m_detallederecursos',ParentWindow,0,Original!)
+
+end event
+
+type m_detallededistritosysectores from menu within m_proyectos
+end type
+
+on m_detallededistritosysectores.create
+call super::create
+this.text = "Detalle de Población Beneficiada"
+this.microhelp = "Detalle de Población Beneficiada"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detallededistritosysectores.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_detpoblaf,'m_detallededistritosysectores',ParentWindow,0,Original!)
+
+
+
+end event
+
+type m_detalledeactividades from menu within m_proyectos
+end type
+
+on m_detalledeactividades.create
+call super::create
+this.text = "Detalle de Actividades"
+this.microhelp = "Detalle de Actividades"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detalledeactividades.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_detactividad,'m_detalledeactividades',ParentWindow,0,Original!)
+end event
+
+type m_detalledefinanciamiento from menu within m_proyectos
+end type
+
+on m_detalledefinanciamiento.create
+call super::create
+this.text = "Detalle de Financiamiento"
+this.microhelp = "Detalle de Financiamiento"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detalledefinanciamiento.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_detfinancmto,'m_detalledefinanciamiento',ParentWindow,0,Original!)
+
+end event
+
+type m_detalledeegresoseingresos from menu within m_proyectos
+end type
+
+on m_detalledeegresoseingresos.create
+call super::create
+this.visible = false
+this.text = "Detalle de Egresos e Ingresos"
+this.enabled = false
+this.microhelp = "Detalle de Egresos e Ingresos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detalledeegresoseingresos.destroy
+call super::destroy
+end on
+
+type m_detalledesituacionyavance from menu within m_proyectos
+end type
+
+on m_detalledesituacionyavance.create
+call super::create
+this.text = "Detalle de Situación y Avance"
+this.microhelp = "Detalle de Situación y Avance"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detalledesituacionyavance.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_detsituacion,'m_detalledesituacionyavance',ParentWindow,0,Original!)
+end event
+
+type m_detalletecnicodelproyecto from menu within m_proyectos
+end type
+
+on m_detalletecnicodelproyecto.create
+call super::create
+this.text = "Detalle Técnico"
+this.microhelp = "Detalle Técnico"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detalletecnicodelproyecto.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_dettecnico,'m_detalletecnicodelproyecto',ParentWindow,0,Original!)
+
+end event
+
+type m_detalledeestados from menu within m_proyectos
+end type
+
+on m_detalledeestados.create
+call super::create
+this.text = "Detalle de Estados"
+this.microhelp = "Detalle de Estados"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detalledeestados.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_detestado,'m_detalledeestados',ParentWindow,0,Original!)
+
+end event
+
+type m_detallederiesgosdeproyectos from menu within m_proyectos
+end type
+
+on m_detallederiesgosdeproyectos.create
+call super::create
+this.text = "Detalle de Riesgos"
+this.microhelp = "Detalle de Riesgos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detallederiesgosdeproyectos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_riesgoproy,'m_detallederiesgosdeproyectos',ParentWindow,0,Original!)
+end event
+
+type m_detalleentregablexactividad from menu within m_proyectos
+end type
+
+on m_detalleentregablexactividad.create
+call super::create
+this.visible = false
+this.text = "Detalle Entregable x Actividad"
+this.enabled = false
+this.microhelp = "Detalle Entregable x Actividad"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detalleentregablexactividad.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+//OpenSheetwithparm(w_mnto_controlentregable,'m_detalleentregablexactividad',ParentWindow,0,Original!)
+end event
+
+type m_seguimiento from menu within menu_gpo
+m_seguimientodeproyectos m_seguimientodeproyectos
+m_tracking m_tracking
+m_controldeentregables m_controldeentregables
+m_detallederesumenejecutivo m_detallederesumenejecutivo
+m_detallederesumenejecutivoespecifico m_detallederesumenejecutivoespecifico
+end type
+
+on m_seguimiento.create
+call super::create
+this.text = "Seguimiento"
+this.microhelp = "Seguimiento"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Seguimiento"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_seguimientodeproyectos=create m_seguimientodeproyectos
+this.m_tracking=create m_tracking
+this.m_controldeentregables=create m_controldeentregables
+this.m_detallederesumenejecutivo=create m_detallederesumenejecutivo
+this.m_detallederesumenejecutivoespecifico=create m_detallederesumenejecutivoespecifico
+this.Item[UpperBound(this.Item)+1]=this.m_seguimientodeproyectos
+this.Item[UpperBound(this.Item)+1]=this.m_tracking
+this.Item[UpperBound(this.Item)+1]=this.m_controldeentregables
+this.Item[UpperBound(this.Item)+1]=this.m_detallederesumenejecutivo
+this.Item[UpperBound(this.Item)+1]=this.m_detallederesumenejecutivoespecifico
+end on
+
+on m_seguimiento.destroy
+call super::destroy
+destroy(this.m_seguimientodeproyectos)
+destroy(this.m_tracking)
+destroy(this.m_controldeentregables)
+destroy(this.m_detallederesumenejecutivo)
+destroy(this.m_detallederesumenejecutivoespecifico)
+end on
+
+type m_seguimientodeproyectos from menu within m_seguimiento
+end type
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_proyectoseguimiento,'m_seguimientodeproyectos',ParentWindow,0,Original!)
+end event
+
+on m_seguimientodeproyectos.create
+call super::create
+this.text = "Seguimiento de Proyectos"
+this.microhelp = "Seguimiento de Proyectos"
+this.toolbaritemname = "browseclasses!"
+this.toolbaritemtext = "Seg. Proy."
+this.toolbaritemorder = 2
+this.menuimage = "browseclasses!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_seguimientodeproyectos.destroy
+call super::destroy
+end on
+
+type m_tracking from menu within m_seguimiento
+end type
+
+on m_tracking.create
+call super::create
+this.text = "WorkFlow o Tracking"
+this.microhelp = "WorkFlow o Tracking"
+this.toolbaritemname = "arrangeicons!"
+this.toolbaritemtext = "W. F."
+this.toolbaritemorder = 4
+this.menuimage = "ArrangeIcons!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_tracking.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_tracking,'m_tracking',ParentWindow,0,Original!)
+end event
+
+type m_controldeentregables from menu within m_seguimiento
+end type
+
+on m_controldeentregables.create
+call super::create
+this.text = "Control de Entregables"
+this.microhelp = "Control de Entregables"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_controldeentregables.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_controlentregable,'m_controldeentregables',ParentWindow,0,Original!)
+
+end event
+
+type m_detallederesumenejecutivo from menu within m_seguimiento
+end type
+
+on m_detallederesumenejecutivo.create
+call super::create
+this.text = "Detalle de Resumen Ejecutivo"
+this.microhelp = "Detalle de Resumen Ejecutivo"
+this.toolbaritemname = "dosedit!"
+this.toolbaritemtext = "Reg. Res. Ejec."
+this.toolbaritemorder = 8
+this.menuimage = "DosEdit!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detallederesumenejecutivo.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_resumavanceproy,'m_detallederesumenejecutivo',ParentWindow,0,Original!)
+end event
+
+type m_detallederesumenejecutivoespecifico from menu within m_seguimiento
+end type
+
+on m_detallederesumenejecutivoespecifico.create
+call super::create
+this.visible = false
+this.text = "Detalle de Resumen Ejecutivo Específico"
+this.microhelp = "Detalle de Resumen Ejecutivo Específico"
+this.toolbaritemvisible = false
+this.menuimage = "Table!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_detallederesumenejecutivoespecifico.destroy
+call super::destroy
+end on
+
+type m_convenios from menu within menu_gpo
+end type
+
+on m_convenios.create
+call super::create
+this.tag = "Convenios"
+this.text = "Convenios"
+this.microhelp = "Convenios"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_convenios.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_detconvenio,'m_convenios',ParentWindow,0,Original!)
+
+end event
+
+type m_desembolsosdeconvenios from menu within menu_gpo
+end type
+
+on m_desembolsosdeconvenios.create
+call super::create
+this.text = "Desembolsos de Convenios"
+this.microhelp = "Desembolsos de Convenios"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_desembolsosdeconvenios.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_dettransfconve,'m_desembolsosdeconvenios',ParentWindow,0,Original!)
+
+end event
+
+type m_contrataciones from menu within menu_gpo
+end type
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+IF ISVALID(w_edt_proyecto) THEN
+	Messagebox (gs_nom_sistema, "Debe de cerrar primero la ventana de edición de proyectos antes de ingresar a esta opción.", Exclamation!)
+	w_edt_proyecto.BringToTop = TRUE
+	RETURN
+END IF
+OpenSheetwithparm(w_mnto_detcontrata,'m_contrataciones',ParentWindow,0,Original!)
+
+
+end event
+
+on m_contrataciones.create
+call super::create
+this.text = "Contrataciones"
+this.microhelp = "Contrataciones"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_contrataciones.destroy
+call super::destroy
+end on
+
+type m_documentosdecomunicacion from menu within menu_gpo
+end type
+
+on m_documentosdecomunicacion.create
+call super::create
+this.text = "Documentos de Comunicación"
+this.microhelp = "Documentos de Comunicación"
+this.menuimage = "ArrangeTables5!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_documentosdecomunicacion.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_docucomunica,'m_documentosdecomunicacion',ParentWindow,0,Original!)
+end event
+
+type m_controldedocumentosadjuntos from menu within menu_gpo
+end type
+
+on m_controldedocumentosadjuntos.create
+call super::create
+this.text = "Control de Documentos Adjuntos"
+this.microhelp = "Control de Documentos Adjuntos"
+this.toolbaritemname = "paste!"
+this.toolbaritemtext = "Docs.Adj."
+this.toolbaritemorder = 6
+this.menuimage = "Paste!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_controldedocumentosadjuntos.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+str_argumentos  lstr_argumen
+if isvalid(w_mnto_dctrldocs) then 
+	Messagebox(gs_nom_sistema, "La ventana que está tratando de abrir ya se encuentra abierta",Exclamation!)
+	return
+end if
+lstr_argumen.arg_nombremenu ='m_controldedocumentosadjuntos'
+lstr_argumen.arg_string[1] = 'claseproyecto_02'
+OpenSheetwithparm(w_mnto_dctrldocs,lstr_argumen,ParentWindow,0,Original!)
+
+end event
+
+type m_gp_obrasterc from menu within menu_gpo
+m_gp_reg_obrasterc m_gp_reg_obrasterc
+end type
+
+on m_gp_obrasterc.create
+call super::create
+this.text = "Planoteca"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_gp_reg_obrasterc=create m_gp_reg_obrasterc
+this.Item[UpperBound(this.Item)+1]=this.m_gp_reg_obrasterc
+end on
+
+on m_gp_obrasterc.destroy
+call super::destroy
+destroy(this.m_gp_reg_obrasterc)
+end on
+
+type m_gp_reg_obrasterc from menu within m_gp_obrasterc
+end type
+
+on m_gp_reg_obrasterc.create
+call super::create
+this.text = "Registro de Expedientes de Obras"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_gp_reg_obrasterc.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_mnto_proyecto_tercero, 'm_gp_reg_obrasterc', ParentWindow, 0, Original!)
+end event
+
+type menu_elc from menu within m_principal
+m_edim m_edim
+m_pcmntodeseleccion m_pcmntodeseleccion
+m_ejecucioncontractual m_ejecucioncontractual
+m_fiscalizacion m_fiscalizacion
+m_absoluciondecontroversias m_absoluciondecontroversias
+m_reporteseinformes m_reporteseinformes
+m_catalogoselc m_catalogoselc
+end type
+
+on menu_elc.create
+call super::create
+this.tag = "Licitaciones y Contrataciones"
+this.visible = false
+this.text = "Licitaciones y Contrataciones"
+this.microhelp = "Licitaciones y Contrataciones"
+this.toolbaritemvisible = false
+this.toolbaritemorder = 5
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Licitaciones"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_edim=create m_edim
+this.m_pcmntodeseleccion=create m_pcmntodeseleccion
+this.m_ejecucioncontractual=create m_ejecucioncontractual
+this.m_fiscalizacion=create m_fiscalizacion
+this.m_absoluciondecontroversias=create m_absoluciondecontroversias
+this.m_reporteseinformes=create m_reporteseinformes
+this.m_catalogoselc=create m_catalogoselc
+this.Item[UpperBound(this.Item)+1]=this.m_edim
+this.Item[UpperBound(this.Item)+1]=this.m_pcmntodeseleccion
+this.Item[UpperBound(this.Item)+1]=this.m_ejecucioncontractual
+this.Item[UpperBound(this.Item)+1]=this.m_fiscalizacion
+this.Item[UpperBound(this.Item)+1]=this.m_absoluciondecontroversias
+this.Item[UpperBound(this.Item)+1]=this.m_reporteseinformes
+this.Item[UpperBound(this.Item)+1]=this.m_catalogoselc
+end on
+
+on menu_elc.destroy
+call super::destroy
+destroy(this.m_edim)
+destroy(this.m_pcmntodeseleccion)
+destroy(this.m_ejecucioncontractual)
+destroy(this.m_fiscalizacion)
+destroy(this.m_absoluciondecontroversias)
+destroy(this.m_reporteseinformes)
+destroy(this.m_catalogoselc)
+end on
+
+type m_edim from menu within menu_elc
+end type
+
+on m_edim.create
+call super::create
+this.text = "EDIM"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_edim.destroy
+call super::destroy
+end on
+
+type m_pcmntodeseleccion from menu within menu_elc
+end type
+
+on m_pcmntodeseleccion.create
+call super::create
+this.text = "Procedimiento de Selección"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_pcmntodeseleccion.destroy
+call super::destroy
+end on
+
+type m_ejecucioncontractual from menu within menu_elc
+end type
+
+on m_ejecucioncontractual.create
+call super::create
+this.text = "Ejecución Contractual"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_ejecucioncontractual.destroy
+call super::destroy
+end on
+
+type m_fiscalizacion from menu within menu_elc
+end type
+
+on m_fiscalizacion.create
+call super::create
+this.text = "Fiscalización"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_fiscalizacion.destroy
+call super::destroy
+end on
+
+type m_absoluciondecontroversias from menu within menu_elc
+end type
+
+on m_absoluciondecontroversias.create
+call super::create
+this.text = "Absolución de Controversias"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_absoluciondecontroversias.destroy
+call super::destroy
+end on
+
+type m_reporteseinformes from menu within menu_elc
+end type
+
+on m_reporteseinformes.create
+call super::create
+this.text = "Reportes e Informes"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_reporteseinformes.destroy
+call super::destroy
+end on
+
+type m_catalogoselc from menu within menu_elc
+end type
+
+on m_catalogoselc.create
+call super::create
+this.text = "Catálogos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_catalogoselc.destroy
+call super::destroy
+end on
+
+type menu_reportes from menu within m_principal
+m_carteradeproyectosporetapa m_carteradeproyectosporetapa
+m_presupuestoporetapayequipo m_presupuestoporetapayequipo
+m_carteradeproyectosresumen m_carteradeproyectosresumen
+m_programacionmultianualdepresupuesto m_programacionmultianualdepresupuesto
+m_pspuestoporfuentesdefinanciamiento m_pspuestoporfuentesdefinanciamiento
+m_proyectosporcoordinador m_proyectosporcoordinador
+m_procesosdecontratacion m_procesosdecontratacion
+m_informedetresgeneraciones m_informedetresgeneraciones
+m_metasfisicas m_metasfisicas
+m_situaciondeconveniosconmvcs m_situaciondeconveniosconmvcs
+m_desembolsosdeconveniosconmvcs m_desembolsosdeconveniosconmvcs
+m_cumplimientodefonafe m_cumplimientodefonafe
+m_pmodelasunass m_pmodelasunass
+m_informesituacionaldeconveniosconmvcs m_informesituacionaldeconveniosconmvcs
+m_informeresumenejecutivo m_informeresumenejecutivo
+m_reportespersonalizados m_reportespersonalizados
+m_reportefichasunass m_reportefichasunass
+m_avancefisicovsavancefinancieroejecutado m_avancefisicovsavancefinancieroejecutado
+m_informegestionproyectomensual m_informegestionproyectomensual
+end type
+
+on menu_reportes.create
+call super::create
+this.tag = "Reportes"
+this.visible = false
+this.text = "Reportes"
+this.microhelp = "Reportes"
+this.toolbaritemvisible = false
+this.toolbaritemorder = 6
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Reportes"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_carteradeproyectosporetapa=create m_carteradeproyectosporetapa
+this.m_presupuestoporetapayequipo=create m_presupuestoporetapayequipo
+this.m_carteradeproyectosresumen=create m_carteradeproyectosresumen
+this.m_programacionmultianualdepresupuesto=create m_programacionmultianualdepresupuesto
+this.m_pspuestoporfuentesdefinanciamiento=create m_pspuestoporfuentesdefinanciamiento
+this.m_proyectosporcoordinador=create m_proyectosporcoordinador
+this.m_procesosdecontratacion=create m_procesosdecontratacion
+this.m_informedetresgeneraciones=create m_informedetresgeneraciones
+this.m_metasfisicas=create m_metasfisicas
+this.m_situaciondeconveniosconmvcs=create m_situaciondeconveniosconmvcs
+this.m_desembolsosdeconveniosconmvcs=create m_desembolsosdeconveniosconmvcs
+this.m_cumplimientodefonafe=create m_cumplimientodefonafe
+this.m_pmodelasunass=create m_pmodelasunass
+this.m_informesituacionaldeconveniosconmvcs=create m_informesituacionaldeconveniosconmvcs
+this.m_informeresumenejecutivo=create m_informeresumenejecutivo
+this.m_reportespersonalizados=create m_reportespersonalizados
+this.m_reportefichasunass=create m_reportefichasunass
+this.m_avancefisicovsavancefinancieroejecutado=create m_avancefisicovsavancefinancieroejecutado
+this.m_informegestionproyectomensual=create m_informegestionproyectomensual
+this.Item[UpperBound(this.Item)+1]=this.m_carteradeproyectosporetapa
+this.Item[UpperBound(this.Item)+1]=this.m_presupuestoporetapayequipo
+this.Item[UpperBound(this.Item)+1]=this.m_carteradeproyectosresumen
+this.Item[UpperBound(this.Item)+1]=this.m_programacionmultianualdepresupuesto
+this.Item[UpperBound(this.Item)+1]=this.m_pspuestoporfuentesdefinanciamiento
+this.Item[UpperBound(this.Item)+1]=this.m_proyectosporcoordinador
+this.Item[UpperBound(this.Item)+1]=this.m_procesosdecontratacion
+this.Item[UpperBound(this.Item)+1]=this.m_informedetresgeneraciones
+this.Item[UpperBound(this.Item)+1]=this.m_metasfisicas
+this.Item[UpperBound(this.Item)+1]=this.m_situaciondeconveniosconmvcs
+this.Item[UpperBound(this.Item)+1]=this.m_desembolsosdeconveniosconmvcs
+this.Item[UpperBound(this.Item)+1]=this.m_cumplimientodefonafe
+this.Item[UpperBound(this.Item)+1]=this.m_pmodelasunass
+this.Item[UpperBound(this.Item)+1]=this.m_informesituacionaldeconveniosconmvcs
+this.Item[UpperBound(this.Item)+1]=this.m_informeresumenejecutivo
+this.Item[UpperBound(this.Item)+1]=this.m_reportespersonalizados
+this.Item[UpperBound(this.Item)+1]=this.m_reportefichasunass
+this.Item[UpperBound(this.Item)+1]=this.m_avancefisicovsavancefinancieroejecutado
+this.Item[UpperBound(this.Item)+1]=this.m_informegestionproyectomensual
+end on
+
+on menu_reportes.destroy
+call super::destroy
+destroy(this.m_carteradeproyectosporetapa)
+destroy(this.m_presupuestoporetapayequipo)
+destroy(this.m_carteradeproyectosresumen)
+destroy(this.m_programacionmultianualdepresupuesto)
+destroy(this.m_pspuestoporfuentesdefinanciamiento)
+destroy(this.m_proyectosporcoordinador)
+destroy(this.m_procesosdecontratacion)
+destroy(this.m_informedetresgeneraciones)
+destroy(this.m_metasfisicas)
+destroy(this.m_situaciondeconveniosconmvcs)
+destroy(this.m_desembolsosdeconveniosconmvcs)
+destroy(this.m_cumplimientodefonafe)
+destroy(this.m_pmodelasunass)
+destroy(this.m_informesituacionaldeconveniosconmvcs)
+destroy(this.m_informeresumenejecutivo)
+destroy(this.m_reportespersonalizados)
+destroy(this.m_reportefichasunass)
+destroy(this.m_avancefisicovsavancefinancieroejecutado)
+destroy(this.m_informegestionproyectomensual)
+end on
+
+event clicked;//rptporfacturar
+end event
+
+type m_carteradeproyectosporetapa from menu within menu_reportes
+end type
+
+on m_carteradeproyectosporetapa.create
+call super::create
+this.visible = false
+this.text = "Cartera de Proyectos por Etapa"
+this.microhelp = "Cartera de Proyectos por Etapa"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_carteradeproyectosporetapa.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+//OpenSheetwithparm(w_rpte_cartproyxetapa,'m_carteradeproyectosporetapa',ParentWindow,0,Original!)
+end event
+
+type m_presupuestoporetapayequipo from menu within menu_reportes
+end type
+
+on m_presupuestoporetapayequipo.create
+call super::create
+this.visible = false
+this.text = "Presupuesto por Etapa y Equipo"
+this.microhelp = "Presupuesto por Etapa y Equipo"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_presupuestoporetapayequipo.destroy
+call super::destroy
+end on
+
+event clicked;//OpenSheetwithparm(w_mnto_proyecto1,'m_presupuestoporetapayequipo',ParentWindow,0,Original!)
+end event
+
+type m_carteradeproyectosresumen from menu within menu_reportes
+end type
+
+on m_carteradeproyectosresumen.create
+call super::create
+this.text = "Cartera de Proyectos Resumen"
+this.microhelp = "Cartera de Proyectos Resumen"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_carteradeproyectosresumen.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_rpte_proyectos_varios,'m_carteradeproyectosresumen',ParentWindow,0,Original!)
+
+
+end event
+
+type m_programacionmultianualdepresupuesto from menu within menu_reportes
+end type
+
+on m_programacionmultianualdepresupuesto.create
+call super::create
+this.text = "Programación Multianual de Presupuesto"
+this.microhelp = "Programación Multianual de Presupuesto"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_programacionmultianualdepresupuesto.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_rpt_progmultipresu,'m_programacionmultianualdepresupuesto',ParentWindow,0,Original!)
+end event
+
+type m_pspuestoporfuentesdefinanciamiento from menu within menu_reportes
+end type
+
+on m_pspuestoporfuentesdefinanciamiento.create
+call super::create
+this.visible = false
+this.text = "Presupuesto por Fuentes de Financiamiento"
+this.microhelp = "Presupuesto por Fuentes de Financiamiento"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_pspuestoporfuentesdefinanciamiento.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_rpt_psptoxfuentefncmto,'m_pspuestoporfuentesdefinanciamiento',ParentWindow,0,Original!)
+end event
+
+type m_proyectosporcoordinador from menu within menu_reportes
+end type
+
+on m_proyectosporcoordinador.create
+call super::create
+this.visible = false
+this.text = "Proyectos por Coordinador"
+this.microhelp = "Proyectos por Coordinador"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_proyectosporcoordinador.destroy
+call super::destroy
+end on
+
+type m_procesosdecontratacion from menu within menu_reportes
+end type
+
+on m_procesosdecontratacion.create
+call super::create
+this.text = "Procesos de Contratación"
+this.microhelp = "Procesos de Contratación"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_procesosdecontratacion.destroy
+call super::destroy
+end on
+
+event clicked;OpenSheetwithparm(w_rpt_proccontrata,'m_procesosdecontratacion',ParentWindow,0,Original!)
+end event
+
+type m_informedetresgeneraciones from menu within menu_reportes
+end type
+
+on m_informedetresgeneraciones.create
+call super::create
+this.visible = false
+this.text = "Informe de Tres Generaciones"
+this.microhelp = "Informe de Tres Generaciones"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_informedetresgeneraciones.destroy
+call super::destroy
+end on
+
+type m_metasfisicas from menu within menu_reportes
+end type
+
+on m_metasfisicas.create
+call super::create
+this.text = "Metas Físicas"
+this.microhelp = "Metas Físicas"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_metasfisicas.destroy
+call super::destroy
+end on
+
+event clicked;OpenSheetwithparm(w_rpt_metasfisicas,'m_metasfisicas',ParentWindow,0,Original!)
+end event
+
+type m_situaciondeconveniosconmvcs from menu within menu_reportes
+end type
+
+on m_situaciondeconveniosconmvcs.create
+call super::create
+this.text = "Situación de Convenios con MVCS"
+this.microhelp = "Situación de Convenios con MVCS"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_situaciondeconveniosconmvcs.destroy
+call super::destroy
+end on
+
+event clicked;OpenSheetwithparm(w_rpt_situacionconv,'m_situaciondeconveniosconmvcs',ParentWindow,0,Original!)
+end event
+
+type m_desembolsosdeconveniosconmvcs from menu within menu_reportes
+end type
+
+on m_desembolsosdeconveniosconmvcs.create
+call super::create
+this.text = "Desembolsos de Convenios con MVCS"
+this.microhelp = "Desembolsos de Convenios con MVCS"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_desembolsosdeconveniosconmvcs.destroy
+call super::destroy
+end on
+
+event clicked;OpenSheetwithparm(w_rpt_convtransfer,'m_desembolsosdeconveniosconmvcs',ParentWindow,0,Original!)
+end event
+
+type m_cumplimientodefonafe from menu within menu_reportes
+end type
+
+on m_cumplimientodefonafe.create
+call super::create
+this.text = "Cumplimiento de FONAFE"
+this.microhelp = "Cumplimiento de FONAFE"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_cumplimientodefonafe.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_rpt_cumplimiento_fonafe,'m_cumplimientodefonafe',ParentWindow,0,Original!)
+end event
+
+type m_pmodelasunass from menu within menu_reportes
+end type
+
+on m_pmodelasunass.create
+call super::create
+this.text = "PMO de la SUNASS"
+this.microhelp = "PMO de la SUNASS"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_pmodelasunass.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+OpenSheetwithparm(w_rpte_pmosunnass,'m_pmodelasunass',ParentWindow,0,Original!)
+
+end event
+
+type m_informesituacionaldeconveniosconmvcs from menu within menu_reportes
+end type
+
+on m_informesituacionaldeconveniosconmvcs.create
+call super::create
+this.text = "Informe Situacional de Convenios con MVCS"
+this.microhelp = "Informe Situacional de Convenios con MVCS"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_informesituacionaldeconveniosconmvcs.destroy
+call super::destroy
+end on
+
+event clicked;OpenSheetwithparm(w_rpt_situacionalconvmvc,'m_informesituacionaldeconveniosconmvcs',ParentWindow,0,Original!)
+end event
+
+type m_informeresumenejecutivo from menu within menu_reportes
+end type
+
+on m_informeresumenejecutivo.create
+call super::create
+this.text = "Informe Resumen Ejecutivo"
+this.microhelp = "Informe Resumen Ejecutivo"
+this.toolbaritemname = "DosEdit5!"
+this.toolbaritemtext = "Gen. Res. Ejec."
+this.toolbaritemorder = 10
+this.menuimage = "Having!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_informeresumenejecutivo.destroy
+call super::destroy
+end on
+
+event clicked;OpenSheetwithparm(w_mnto_generadorinforme,'m_informeresumenejecutivo',ParentWindow,0,Original!)
+
+end event
+
+type m_reportespersonalizados from menu within menu_reportes
+m_reportepersonalizadox m_reportepersonalizadox
+m_dd m_dd
+m_reportedinámicopredefinidos m_reportedinámicopredefinidos
+end type
+
+on m_reportespersonalizados.create
+call super::create
+this.text = "Reportes Personalizados"
+this.microhelp = "Reportes Personalizados"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_reportepersonalizadox=create m_reportepersonalizadox
+this.m_dd=create m_dd
+this.m_reportedinámicopredefinidos=create m_reportedinámicopredefinidos
+this.Item[UpperBound(this.Item)+1]=this.m_reportepersonalizadox
+this.Item[UpperBound(this.Item)+1]=this.m_dd
+this.Item[UpperBound(this.Item)+1]=this.m_reportedinámicopredefinidos
+end on
+
+on m_reportespersonalizados.destroy
+call super::destroy
+destroy(this.m_reportepersonalizadox)
+destroy(this.m_dd)
+destroy(this.m_reportedinámicopredefinidos)
+end on
+
+type m_reportepersonalizadox from menu within m_reportespersonalizados
+end type
+
+event clicked;OpenSheetwithparm(w_rpte_dinamico,'m_reportepersonalizadox',ParentWindow,0,layered!)
+
+end event
+
+on m_reportepersonalizadox.create
+call super::create
+this.text = "Reporte Dinámico con Parámetros Básicos"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_reportepersonalizadox.destroy
+call super::destroy
+end on
+
+type m_dd from menu within m_reportespersonalizados
+end type
+
+on m_dd.create
+call super::create
+this.visible = false
+this.text = "Reporte Dinámico con Parámetros asociadas a Tablas"
+this.toolbaritemvisible = false
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_dd.destroy
+call super::destroy
+end on
+
+event clicked;//OpenSheetwithparm(w_rpte_dinamico_ntablas,'m_dd',ParentWindow,0,layered!)
+
+end event
+
+type m_reportedinámicopredefinidos from menu within m_reportespersonalizados
+end type
+
+on m_reportedinámicopredefinidos.create
+call super::create
+this.text = "Reporte Dinámico Pre-definidos"
+this.toolbaritemname = "createindex!"
+this.toolbaritemtext = "Rpt. Pers."
+this.toolbaritemorder = 5
+this.menuimage = "CreateIndex!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_reportedinámicopredefinidos.destroy
+call super::destroy
+end on
+
+event clicked;//OpenSheetwithparm(w_rpte_dinamico_definido,'m_reportedinámicopredefinidos',ParentWindow,0,layered!)
+OpenSheetwithparm(w_rpte_dinamico_definido_new,'m_reportedinámicopredefinidos',ParentWindow,0,original!)
+end event
+
+type m_reportefichasunass from menu within menu_reportes
+end type
+
+on m_reportefichasunass.create
+call super::create
+this.text = "Reporte Ficha Sunass"
+this.microhelp = "Reporte Ficha Sunass"
+this.toolbaritemname = "custom081!"
+this.toolbaritemtext = "F. Sunass"
+this.toolbaritemorder = 7
+this.menuimage = "Custom081!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_reportefichasunass.destroy
+call super::destroy
+end on
+
+event clicked;OpenSheetwithparm(w_rpte_ficha_sunass,'m_reportefichasunass',ParentWindow,0,layered!)
+end event
+
+type m_avancefisicovsavancefinancieroejecutado from menu within menu_reportes
+end type
+
+on m_avancefisicovsavancefinancieroejecutado.create
+call super::create
+this.visible = false
+this.text = "Avance Fisico Vs Avance Financiero Ejecutado"
+this.microhelp = "Avance Fisico Vs Avance Financiero Ejecutado"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_avancefisicovsavancefinancieroejecutado.destroy
+call super::destroy
+end on
+
+type m_informegestionproyectomensual from menu within menu_reportes
+end type
+
+on m_informegestionproyectomensual.create
+call super::create
+this.text = "Informe de Gestión de Proyectos mensual"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_informegestionproyectomensual.destroy
+call super::destroy
+end on
+
+event clicked;//Control de cambio 6 - SED-FON-127 - cayauja 17.03.23
+OpenSheetwithparm(w_mnto_informemensualproy,'m_informegestionproyectomensual',ParentWindow,0,Original!)
+end event
+
+type m_sccm from menu within m_principal
+m_mantenimientodemateriales m_mantenimientodemateriales
+m_reportessccm m_reportessccm
+end type
+
+on m_sccm.create
+call super::create
+this.tag = "SCCM"
+this.visible = false
+this.text = "SCCM"
+this.microhelp = "SCCM"
+this.toolbaritemvisible = false
+this.toolbaritemorder = 7
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "SCCM"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_mantenimientodemateriales=create m_mantenimientodemateriales
+this.m_reportessccm=create m_reportessccm
+this.Item[UpperBound(this.Item)+1]=this.m_mantenimientodemateriales
+this.Item[UpperBound(this.Item)+1]=this.m_reportessccm
+end on
+
+on m_sccm.destroy
+call super::destroy
+destroy(this.m_mantenimientodemateriales)
+destroy(this.m_reportessccm)
+end on
+
+type m_mantenimientodemateriales from menu within m_sccm
+m_lineadeproducto m_lineadeproducto
+m_ensayosccm m_ensayosccm
+m_productosccm m_productosccm
+m_empresasccm m_empresasccm
+m_lotesccm m_lotesccm
+end type
+
+on m_mantenimientodemateriales.create
+call super::create
+this.text = "Mantenimiento de Materiales"
+this.microhelp = "Mantenimiento de Materiales"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_lineadeproducto=create m_lineadeproducto
+this.m_ensayosccm=create m_ensayosccm
+this.m_productosccm=create m_productosccm
+this.m_empresasccm=create m_empresasccm
+this.m_lotesccm=create m_lotesccm
+this.Item[UpperBound(this.Item)+1]=this.m_lineadeproducto
+this.Item[UpperBound(this.Item)+1]=this.m_ensayosccm
+this.Item[UpperBound(this.Item)+1]=this.m_productosccm
+this.Item[UpperBound(this.Item)+1]=this.m_empresasccm
+this.Item[UpperBound(this.Item)+1]=this.m_lotesccm
+end on
+
+on m_mantenimientodemateriales.destroy
+call super::destroy
+destroy(this.m_lineadeproducto)
+destroy(this.m_ensayosccm)
+destroy(this.m_productosccm)
+destroy(this.m_empresasccm)
+destroy(this.m_lotesccm)
+end on
+
+type m_lineadeproducto from menu within m_mantenimientodemateriales
+end type
+
+on m_lineadeproducto.create
+call super::create
+this.text = "Línea de Producto"
+this.microhelp = "Línea de Producto"
+this.menuimage = "Regenerate5!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_lineadeproducto.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+/*
+Autor		    : Javier Gomero Taype
+Descripción :  Abre ventana de Mantenimiento de Linea de Producto
+Fecha		    : 18/01/2017
+--------------------------------------------------------------------------------------------------------------
+Modificaciones
+Id.	Persona	Fecha		Descripción
+--------------------------------------------------------------------------------------------------------------
+*/
+
+OpenSheet(w_m_linea_producto, w_principal, 0, layered!)
+end event
+
+type m_ensayosccm from menu within m_mantenimientodemateriales
+end type
+
+on m_ensayosccm.create
+call super::create
+this.text = "Ensayo SCCM"
+this.microhelp = "Ensayo SCCM"
+this.menuimage = "Custom093!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_ensayosccm.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+/*
+Autor		    : Javier Gomero Taype
+Descripción :  Abre ventana de Mantenimiento de Linea de Producto
+Fecha		    : 25/01/2017
+--------------------------------------------------------------------------------------------------------------
+Modificaciones
+Id.	Persona	Fecha		Descripción
+--------------------------------------------------------------------------------------------------------------
+*/
+
+OpenSheet(w_m_ensayo, w_principal, 0, layered!)
+end event
+
+type m_productosccm from menu within m_mantenimientodemateriales
+end type
+
+on m_productosccm.create
+call super::create
+this.text = "Producto SCCM"
+this.microhelp = "Producto SCCM"
+this.menuimage = "RegistrationDir5!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_productosccm.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+/*
+Autor		    : Ronald Ramirez Quiroz
+Descripción : Abre ventana de Mantenimiento de Productos
+Fecha		    : 18/01/2017
+--------------------------------------------------------------------------------------------------------------
+Modificaciones
+Id.	Persona	Fecha		Descripción
+--------------------------------------------------------------------------------------------------------------
+*/
+
+OpenSheet(w_m_producto, w_principal, 0, layered!)
+end event
+
+type m_empresasccm from menu within m_mantenimientodemateriales
+end type
+
+on m_empresasccm.create
+call super::create
+this.text = "Empresa SCCM"
+this.microhelp = "Empresa SCCM"
+this.menuimage = "Library!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_empresasccm.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+/*
+Autor		    : Ronald Ramirez Quiroz
+Descripción : Abre ventana de Mantenimiento de Productos
+Fecha		    : 25/01/2017
+--------------------------------------------------------------------------------------------------------------
+Modificaciones
+Id.	Persona	Fecha		Descripción
+--------------------------------------------------------------------------------------------------------------
+*/
+
+OpenSheet(w_m_empresa, w_principal, 0, Layered!)
+
+end event
+
+type m_lotesccm from menu within m_mantenimientodemateriales
+end type
+
+on m_lotesccm.create
+call super::create
+this.text = "Lote SCCM"
+this.microhelp = "Lote SCCM"
+this.menuimage = "Move!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_lotesccm.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+/*
+Autor		    : Ronald Ramirez Quiroz
+Descripción : Abre ventana de Mantenimiento de Productos
+Fecha		    : 26/01/2017
+--------------------------------------------------------------------------------------------------------------
+Modificaciones
+Id.	Persona	Fecha		Descripción
+--------------------------------------------------------------------------------------------------------------
+*/
+
+OpenSheet(w_m_lote, w_principal, 0, Layered!)
+
+end event
+
+type m_reportessccm from menu within m_sccm
+m_stockdelotes m_stockdelotes
+m_materialesentregadosporobra m_materialesentregadosporobra
+m_protocolodeensayosporobras m_protocolodeensayosporobras
+end type
+
+on m_reportessccm.create
+call super::create
+this.text = "Reportes SCCM"
+this.microhelp = "Reportes SCCM"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_stockdelotes=create m_stockdelotes
+this.m_materialesentregadosporobra=create m_materialesentregadosporobra
+this.m_protocolodeensayosporobras=create m_protocolodeensayosporobras
+this.Item[UpperBound(this.Item)+1]=this.m_stockdelotes
+this.Item[UpperBound(this.Item)+1]=this.m_materialesentregadosporobra
+this.Item[UpperBound(this.Item)+1]=this.m_protocolodeensayosporobras
+end on
+
+on m_reportessccm.destroy
+call super::destroy
+destroy(this.m_stockdelotes)
+destroy(this.m_materialesentregadosporobra)
+destroy(this.m_protocolodeensayosporobras)
+end on
+
+type m_stockdelotes from menu within m_reportessccm
+end type
+
+on m_stockdelotes.create
+call super::create
+this.text = "Stock de Lotes"
+this.microhelp = "Stock de Lotes"
+this.menuimage = "Report!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_stockdelotes.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+/*
+Autor		    : Javier Gomero Taype
+Descripción :  Abre ventana para listar Lote
+Fecha		    : 15/02/2017
+--------------------------------------------------------------------------------------------------------------
+Modificaciones
+Id.	Persona	Fecha		Descripción
+--------------------------------------------------------------------------------------------------------------
+*/
+
+OpenSheet(w_s_listar_lote, w_principal, 0, original!)
+
+end event
+
+type m_materialesentregadosporobra from menu within m_reportessccm
+end type
+
+on m_materialesentregadosporobra.create
+call super::create
+this.text = "Materiales Entregados por Obra"
+this.microhelp = "Materiales Entregados por Obra"
+this.menuimage = "RunReport!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_materialesentregadosporobra.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+/*
+Autor		    : Javier Gomero Taype
+Descripción :  Abre ventana para listar de materiales
+Fecha		    : 21/02/2017
+--------------------------------------------------------------------------------------------------------------
+Modificaciones
+Id.	Persona	Fecha		Descripción
+--------------------------------------------------------------------------------------------------------------
+*/
+
+OpenSheet(w_s_listar_materiales, w_principal, 0, original!)
+end event
+
+type m_protocolodeensayosporobras from menu within m_reportessccm
+end type
+
+on m_protocolodeensayosporobras.create
+call super::create
+this.visible = false
+this.text = "Protocolo de Ensayos por Obras"
+this.microhelp = "Protocolo de Ensayos por Obras"
+this.menuimage = "PlaceColumn!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_protocolodeensayosporobras.destroy
+call super::destroy
+end on
+
+event clicked;//Se le debe pasar el nombre de menu como parametro a la ventana
+/*
+Autor		    : Ronald Ramirez Quiroz
+Descripción : Abre ventana para listar de Lotes por Proyecto
+Fecha		    : 24/02/2017
+--------------------------------------------------------------------------------------------------------------
+Modificaciones
+Id.	Persona	Fecha		Descripción
+--------------------------------------------------------------------------------------------------------------
+*/
+
+OpenSheet( w_s_listar_lote_proyecto, w_principal, 0, Original!)
+end event
+
+type menu_seguridad from menu within m_principal
+usuarios usuarios
+modulos modulos
+perfiles perfiles
+accesos accesos
+usuario-empresa usuario-empresa
+cambioclave cambioclave
+parametros-sistema parametros-sistema
+m_2 m_2
+empresas empresas
+end type
+
+on menu_seguridad.create
+call super::create
+this.text = "Seguridad"
+this.microhelp = "Seguridad"
+this.toolbaritemvisible = false
+this.toolbaritemorder = 8
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.usuarios=create usuarios
+this.modulos=create modulos
+this.perfiles=create perfiles
+this.accesos=create accesos
+this.usuario-empresa=create usuario-empresa
+this.cambioclave=create cambioclave
+this.parametros-sistema=create parametros-sistema
+this.m_2=create m_2
+this.empresas=create empresas
+this.Item[UpperBound(this.Item)+1]=this.usuarios
+this.Item[UpperBound(this.Item)+1]=this.modulos
+this.Item[UpperBound(this.Item)+1]=this.perfiles
+this.Item[UpperBound(this.Item)+1]=this.accesos
+this.Item[UpperBound(this.Item)+1]=this.usuario-empresa
+this.Item[UpperBound(this.Item)+1]=this.cambioclave
+this.Item[UpperBound(this.Item)+1]=this.parametros-sistema
+this.Item[UpperBound(this.Item)+1]=this.m_2
+this.Item[UpperBound(this.Item)+1]=this.empresas
+end on
+
+on menu_seguridad.destroy
+call super::destroy
+destroy(this.usuarios)
+destroy(this.modulos)
+destroy(this.perfiles)
+destroy(this.accesos)
+destroy(this.usuario-empresa)
+destroy(this.cambioclave)
+destroy(this.parametros-sistema)
+destroy(this.m_2)
+destroy(this.empresas)
+end on
+
+type usuarios from menu within menu_seguridad
+end type
+
+on usuarios.create
+call super::create
+this.visible = false
+this.text = "Clientes del Sistema"
+this.microhelp = "Administración de los clientes del Sistema"
+this.toolbaritemvisible = false
+this.menuimage = "Custom076!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on usuarios.destroy
+call super::destroy
+end on
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_usuarios,'usuarios_01',ParentWindow,0,Original!)
+end event
+
+type modulos from menu within menu_seguridad
+end type
+
+on modulos.create
+call super::create
+this.visible = false
+this.text = "Módulos del Sistema"
+this.microhelp = "Administración de los Módulos del Sistema"
+this.toolbaritemvisible = false
+this.menuimage = "ArrangeTables!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on modulos.destroy
+call super::destroy
+end on
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_sistemas,'modulos_01',ParentWindow,0,Original!)
+end event
+
+type perfiles from menu within menu_seguridad
+end type
+
+on perfiles.create
+call super::create
+this.visible = false
+this.text = "Perfiles de Acceso"
+this.microhelp = "Administración de los Perfiles "
+this.toolbaritemvisible = false
+this.menuimage = "SelectAndRun!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on perfiles.destroy
+call super::destroy
+end on
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_perfil,'perfiles_01',ParentWindow,0,Original!)
+end event
+
+type accesos from menu within menu_seguridad
+end type
+
+on accesos.create
+call super::create
+this.visible = false
+this.text = "Administrar Accesos"
+this.microhelp = "Administración de los Accesos a las opciones del sistema"
+this.toolbaritemvisible = false
+this.menuimage = "Custom016!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on accesos.destroy
+call super::destroy
+end on
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_edt_accesos_x_perfil,'accesos_01',ParentWindow,0,Original!)
+end event
+
+type usuario-empresa from menu within menu_seguridad
+end type
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_edt_sucursales_x_usuario,'usuario-empresa_01',ParentWindow,0,Original!)
+end event
+
+on usuario-empresa.create
+call super::create
+this.visible = false
+this.text = "Asignar Clientes a Empresas"
+this.microhelp = "Asigna Clientes del sistema a sus respectivas Empresas"
+this.toolbaritemvisible = false
+this.menuimage = "Move!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on usuario-empresa.destroy
+call super::destroy
+end on
+
+type cambioclave from menu within menu_seguridad
+end type
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+OpenSheetwithparm(w_cambio_clave,'cambioclave_01',ParentWindow,0,Original!)
+end event
+
+on cambioclave.create
+call super::create
+this.text = "Cambio de clave"
+this.microhelp = "Actualizar clave de acceso al sistema"
+this.toolbaritemvisible = false
+this.menuimage = "imagenes\Cambio_clave.ico"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on cambioclave.destroy
+call super::destroy
+end on
+
+type parametros-sistema from menu within menu_seguridad
+end type
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_tabla_datos,'Parametros-sistema_01',ParentWindow,0,Original!)
+end event
+
+on parametros-sistema.create
+call super::create
+this.visible = false
+this.text = "Parámetros del Sistema"
+this.microhelp = "Parámetros Generales del Sistema"
+this.toolbaritemvisible = false
+this.menuimage = "UnionReturn!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on parametros-sistema.destroy
+call super::destroy
+end on
+
+type m_2 from menu within menu_seguridad
+end type
+
+on m_2.create
+call super::create
+this.text = "-"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_2.destroy
+call super::destroy
+end on
+
+type empresas from menu within menu_seguridad
+end type
+
+event clicked;//se le agrega a la opción '_' más el código del sistema
+//OpenSheetwithparm(w_mnto_empresas,'empresas_01',ParentWindow,0,Original!)
+end event
+
+on empresas.create
+call super::create
+this.visible = false
+this.text = "Empresas"
+this.microhelp = "Actualiza información de las Empresas"
+this.toolbaritemvisible = false
+this.menuimage = "Copy!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on empresas.destroy
+call super::destroy
+end on
+
+type m_herramientas from menu within m_principal
+m_1 m_1
+m_configurarimpresora m_configurarimpresora
+m_blockdenotas m_blockdenotas
+m_05 m_05
+ventanas ventanas
+m_visorpowersoftreport m_visorpowersoftreport
+end type
+
+on m_herramientas.create
+call super::create
+this.text = "Herramientas"
+this.microhelp = "Menú Herramientas"
+this.toolbaritemvisible = false
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Herramientas"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_1=create m_1
+this.m_configurarimpresora=create m_configurarimpresora
+this.m_blockdenotas=create m_blockdenotas
+this.m_05=create m_05
+this.ventanas=create ventanas
+this.m_visorpowersoftreport=create m_visorpowersoftreport
+this.Item[UpperBound(this.Item)+1]=this.m_1
+this.Item[UpperBound(this.Item)+1]=this.m_configurarimpresora
+this.Item[UpperBound(this.Item)+1]=this.m_blockdenotas
+this.Item[UpperBound(this.Item)+1]=this.m_05
+this.Item[UpperBound(this.Item)+1]=this.ventanas
+this.Item[UpperBound(this.Item)+1]=this.m_visorpowersoftreport
+end on
+
+on m_herramientas.destroy
+call super::destroy
+destroy(this.m_1)
+destroy(this.m_configurarimpresora)
+destroy(this.m_blockdenotas)
+destroy(this.m_05)
+destroy(this.ventanas)
+destroy(this.m_visorpowersoftreport)
+end on
+
+type m_1 from menu within m_herramientas
+end type
+
+event clicked;RUN("CALC.EXE")
+end event
+
+on m_1.create
+call super::create
+this.text = "Calculadora"
+this.microhelp = "Activa la Calculadora"
+this.toolbaritemvisible = false
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_1.destroy
+call super::destroy
+end on
+
+type m_configurarimpresora from menu within m_herramientas
+end type
+
+on m_configurarimpresora.create
+call super::create
+this.text = "Configurar Impresora"
+this.microhelp = "Configurar las Características de la Impresora"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_configurarimpresora.destroy
+call super::destroy
+end on
+
+event clicked;PRINTSETUP()
+end event
+
+type m_blockdenotas from menu within m_herramientas
+end type
+
+event clicked;RUN ("NotePad.exe")
+end event
+
+on m_blockdenotas.create
+call super::create
+this.text = "Block de Notas"
+this.microhelp = "Activar el Block de Notas"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_blockdenotas.destroy
+call super::destroy
+end on
+
+type m_05 from menu within m_herramientas
+end type
+
+on m_05.create
+call super::create
+this.text = "-"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_05.destroy
+call super::destroy
+end on
+
+type ventanas from menu within m_herramientas
+m_0 m_0
+m_horizontal m_horizontal
+m_extendida m_extendida
+m_cascada m_cascada
+end type
+
+on ventanas.create
+call super::create
+this.text = "Ventanas"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Ventanas"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_0=create m_0
+this.m_horizontal=create m_horizontal
+this.m_extendida=create m_extendida
+this.m_cascada=create m_cascada
+this.Item[UpperBound(this.Item)+1]=this.m_0
+this.Item[UpperBound(this.Item)+1]=this.m_horizontal
+this.Item[UpperBound(this.Item)+1]=this.m_extendida
+this.Item[UpperBound(this.Item)+1]=this.m_cascada
+end on
+
+on ventanas.destroy
+call super::destroy
+destroy(this.m_0)
+destroy(this.m_horizontal)
+destroy(this.m_extendida)
+destroy(this.m_cascada)
+end on
+
+type m_0 from menu within ventanas
+end type
+
+event clicked;ParentWindow.ArrangeSheets(Tile!)
+end event
+
+on m_0.create
+call super::create
+this.text = "Vertical"
+this.microhelp = "Muestra todas las Ventanas Activas de forma Vertical"
+this.menuimage = "Tile!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_0.destroy
+call super::destroy
+end on
+
+type m_horizontal from menu within ventanas
+end type
+
+event clicked;ParentWindow.ArrangeSheets(TileHorizontal!)
+end event
+
+on m_horizontal.create
+call super::create
+this.text = "Horizontal"
+this.microhelp = "Muestra todas las Ventanas Activas de forma Horizontal"
+this.menuimage = "Horizontal!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_horizontal.destroy
+call super::destroy
+end on
+
+type m_extendida from menu within ventanas
+end type
+
+event clicked;ParentWindow.ArrangeSheets(Layer!)
+end event
+
+on m_extendida.create
+call super::create
+this.text = "Extendida"
+this.microhelp = "Muestra las Ventanas activas en forma Completa"
+this.menuimage = "Layer!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_extendida.destroy
+call super::destroy
+end on
+
+type m_cascada from menu within ventanas
+end type
+
+event clicked;ParentWindow.ArrangeSheets(Cascade!)
+end event
+
+on m_cascada.create
+call super::create
+this.text = "Cascada"
+this.microhelp = "Muetra las ventanas una detrás de Otra"
+this.menuimage = "Cascade!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_cascada.destroy
+call super::destroy
+end on
+
+type m_visorpowersoftreport from menu within m_herramientas
+end type
+
+event clicked;OpenSheetwithparm(w_visor,'m_visorpowersoftreport',ParentWindow,0,Original!)
+end event
+
+on m_visorpowersoftreport.create
+call super::create
+this.text = "Visor PowerSoft Report"
+this.menuimage = "Preview!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_visorpowersoftreport.destroy
+call super::destroy
+end on
+
+type m_ayuda from menu within m_principal
+m_acercadelsistema m_acercadelsistema
+end type
+
+on m_ayuda.create
+call super::create
+this.text = "Ayuda"
+this.microhelp = "Menú Ayuda"
+this.toolbaritemvisible = false
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_acercadelsistema=create m_acercadelsistema
+this.Item[UpperBound(this.Item)+1]=this.m_acercadelsistema
+end on
+
+on m_ayuda.destroy
+call super::destroy
+destroy(this.m_acercadelsistema)
+end on
+
+type m_acercadelsistema from menu within m_ayuda
+end type
+
+event clicked;Open (w_acerca_de)
+end event
+
+on m_acercadelsistema.create
+call super::create
+this.text = "Acerca del Sistema"
+this.microhelp = "Información Acerca del Sistema"
+this.menuimage = "Asterisk!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_acercadelsistema.destroy
+call super::destroy
+end on
+

@@ -1,0 +1,2306 @@
+﻿$PBExportHeader$m_base_mnto.srm
+forward
+global type m_base_mnto from m_principal
+end type
+type m_registro from menu within m_base_mnto
+end type
+type m_nuevo from menu within m_registro
+end type
+type m_modificar from menu within m_registro
+end type
+type m_anular from menu within m_registro
+end type
+type m_filtrar from menu within m_registro
+end type
+type m_exportar from menu within m_registro
+end type
+type m_recuperar from menu within m_registro
+end type
+type m_vistaprevia from menu within m_registro
+end type
+type m_borrar from menu within m_registro
+end type
+type m_activar from menu within m_registro
+end type
+type m_cerrar from menu within m_registro
+end type
+type m_registro from menu within m_base_mnto
+m_nuevo m_nuevo
+m_modificar m_modificar
+m_anular m_anular
+m_filtrar m_filtrar
+m_exportar m_exportar
+m_recuperar m_recuperar
+m_vistaprevia m_vistaprevia
+m_borrar m_borrar
+m_activar m_activar
+m_cerrar m_cerrar
+end type
+global type m_base_mnto from m_principal
+m_registro m_registro
+end type
+end forward
+
+global type m_base_mnto from m_principal
+m_registro m_registro
+end type
+global m_base_mnto m_base_mnto
+
+on m_base_mnto.create
+m_base_mnto=this
+call super::create
+this.text = "m_base_mnto"
+this.m_registro=create m_registro
+this.Item[UpperBound(this.Item)+1]=this.m_registro
+end on
+
+on m_base_mnto.destroy
+call super::destroy
+destroy(this.m_registro)
+end on
+
+type menu_archivos from m_principal`menu_archivos within m_base_mnto
+end type
+
+on menu_archivos.create
+call super::create
+end on
+
+on menu_archivos.destroy
+call super::destroy
+end on
+
+type asociados from m_principal`asociados within menu_archivos
+end type
+
+on asociados.create
+call super::create
+end on
+
+on asociados.destroy
+call super::destroy
+end on
+
+type sucursal from m_principal`sucursal within menu_archivos
+end type
+
+on sucursal.create
+call super::create
+end on
+
+on sucursal.destroy
+call super::destroy
+end on
+
+type contactos from m_principal`contactos within menu_archivos
+end type
+
+on contactos.create
+call super::create
+end on
+
+on contactos.destroy
+call super::destroy
+end on
+
+type m_3 from m_principal`m_3 within menu_archivos
+end type
+
+on m_3.create
+call super::create
+end on
+
+on m_3.destroy
+call super::destroy
+end on
+
+type tipodcmtos from m_principal`tipodcmtos within menu_archivos
+end type
+
+on tipodcmtos.create
+call super::create
+end on
+
+on tipodcmtos.destroy
+call super::destroy
+end on
+
+type dcmtos-comercial from m_principal`dcmtos-comercial within tipodcmtos
+end type
+
+on dcmtos-comercial.create
+call super::create
+end on
+
+on dcmtos-comercial.destroy
+call super::destroy
+end on
+
+type dcmtos-identidad from m_principal`dcmtos-identidad within tipodcmtos
+end type
+
+on dcmtos-identidad.create
+call super::create
+end on
+
+on dcmtos-identidad.destroy
+call super::destroy
+end on
+
+type paises from m_principal`paises within menu_archivos
+end type
+
+on paises.create
+call super::create
+end on
+
+on paises.destroy
+call super::destroy
+end on
+
+type m_departamentos from m_principal`m_departamentos within menu_archivos
+end type
+
+on m_departamentos.create
+call super::create
+end on
+
+on m_departamentos.destroy
+call super::destroy
+end on
+
+type m_provincias from m_principal`m_provincias within menu_archivos
+end type
+
+on m_provincias.create
+call super::create
+end on
+
+on m_provincias.destroy
+call super::destroy
+end on
+
+type m_distritos from m_principal`m_distritos within menu_archivos
+end type
+
+on m_distritos.create
+call super::create
+end on
+
+on m_distritos.destroy
+call super::destroy
+end on
+
+type m_localidades from m_principal`m_localidades within menu_archivos
+end type
+
+on m_localidades.create
+call super::create
+end on
+
+on m_localidades.destroy
+call super::destroy
+end on
+
+type m_sectores from m_principal`m_sectores within menu_archivos
+end type
+
+on m_sectores.create
+call super::create
+end on
+
+on m_sectores.destroy
+call super::destroy
+end on
+
+type ubigeos from m_principal`ubigeos within menu_archivos
+end type
+
+on ubigeos.create
+call super::create
+end on
+
+on ubigeos.destroy
+call super::destroy
+end on
+
+type m_salir from m_principal`m_salir within menu_archivos
+end type
+
+on m_salir.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_salir.destroy
+call super::destroy
+end on
+
+type m_configuraciones from m_principal`m_configuraciones within m_base_mnto
+end type
+
+on m_configuraciones.create
+call super::create
+end on
+
+on m_configuraciones.destroy
+call super::destroy
+end on
+
+type m_catalogos from m_principal`m_catalogos within m_configuraciones
+end type
+
+on m_catalogos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_catalogos.destroy
+call super::destroy
+end on
+
+type m_clasificaciondeproyectos from m_principal`m_clasificaciondeproyectos within m_catalogos
+end type
+
+on m_clasificaciondeproyectos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_clasificaciondeproyectos.destroy
+call super::destroy
+end on
+
+type m_fases from m_principal`m_fases within m_catalogos
+end type
+
+on m_fases.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_fases.destroy
+call super::destroy
+end on
+
+type m_procesos from m_principal`m_procesos within m_catalogos
+end type
+
+on m_procesos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_procesos.destroy
+call super::destroy
+end on
+
+type m_actividades from m_principal`m_actividades within m_catalogos
+end type
+
+on m_actividades.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_actividades.destroy
+call super::destroy
+end on
+
+type m_tiposdeproyectos from m_principal`m_tiposdeproyectos within m_catalogos
+end type
+
+on m_tiposdeproyectos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_tiposdeproyectos.destroy
+call super::destroy
+end on
+
+type m_tiposdeobra from m_principal`m_tiposdeobra within m_catalogos
+end type
+
+on m_tiposdeobra.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_tiposdeobra.destroy
+call super::destroy
+end on
+
+type m_tiposdeprograma from m_principal`m_tiposdeprograma within m_catalogos
+end type
+
+on m_tiposdeprograma.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_tiposdeprograma.destroy
+call super::destroy
+end on
+
+type m_tiposdefinanciamiento from m_principal`m_tiposdefinanciamiento within m_catalogos
+end type
+
+on m_tiposdefinanciamiento.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_tiposdefinanciamiento.destroy
+call super::destroy
+end on
+
+type m_entidadesdefinanciamiento from m_principal`m_entidadesdefinanciamiento within m_catalogos
+end type
+
+on m_entidadesdefinanciamiento.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_entidadesdefinanciamiento.destroy
+call super::destroy
+end on
+
+type m_estadosdeproyectos from m_principal`m_estadosdeproyectos within m_catalogos
+end type
+
+on m_estadosdeproyectos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_estadosdeproyectos.destroy
+call super::destroy
+end on
+
+type m_situacionesdeproyectos from m_principal`m_situacionesdeproyectos within m_catalogos
+end type
+
+on m_situacionesdeproyectos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_situacionesdeproyectos.destroy
+call super::destroy
+end on
+
+type m_tiposdecomponentesfisicos from m_principal`m_tiposdecomponentesfisicos within m_catalogos
+end type
+
+on m_tiposdecomponentesfisicos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_tiposdecomponentesfisicos.destroy
+call super::destroy
+end on
+
+type m_tipoentregables from m_principal`m_tipoentregables within m_catalogos
+end type
+
+on m_tipoentregables.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_tipoentregables.destroy
+call super::destroy
+end on
+
+type m_4 from m_principal`m_4 within m_catalogos
+end type
+
+on m_4.create
+call super::create
+this.menuanimation = true
+end on
+
+on m_4.destroy
+call super::destroy
+end on
+
+type m_unidadesformuladoras from m_principal`m_unidadesformuladoras within m_catalogos
+end type
+
+on m_unidadesformuladoras.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_unidadesformuladoras.destroy
+call super::destroy
+end on
+
+type m_areasformuladoras from m_principal`m_areasformuladoras within m_catalogos
+end type
+
+on m_areasformuladoras.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_areasformuladoras.destroy
+call super::destroy
+end on
+
+type m_proveedores from m_principal`m_proveedores within m_catalogos
+end type
+
+on m_proveedores.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_proveedores.destroy
+call super::destroy
+end on
+
+type m_roles from m_principal`m_roles within m_catalogos
+end type
+
+on m_roles.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_roles.destroy
+call super::destroy
+end on
+
+type m_recursos from m_principal`m_recursos within m_catalogos
+end type
+
+on m_recursos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_recursos.destroy
+call super::destroy
+end on
+
+type m_normaspriorizacion from m_principal`m_normaspriorizacion within m_catalogos
+end type
+
+on m_normaspriorizacion.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_normaspriorizacion.destroy
+call super::destroy
+end on
+
+type m_5 from m_principal`m_5 within m_catalogos
+end type
+
+on m_5.create
+call super::create
+end on
+
+on m_5.destroy
+call super::destroy
+end on
+
+type m_tiposdedocumentosadm from m_principal`m_tiposdedocumentosadm within m_catalogos
+end type
+
+on m_tiposdedocumentosadm.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_tiposdedocumentosadm.destroy
+call super::destroy
+end on
+
+type m_parametrostiposdocsadm from m_principal`m_parametrostiposdocsadm within m_catalogos
+end type
+
+on m_parametrostiposdocsadm.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_parametrostiposdocsadm.destroy
+call super::destroy
+end on
+
+type m_plantillas from m_principal`m_plantillas within m_configuraciones
+end type
+
+on m_plantillas.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_plantillas.destroy
+call super::destroy
+end on
+
+type m_conceptosdeingresosyegresos from m_principal`m_conceptosdeingresosyegresos within m_plantillas
+end type
+
+on m_conceptosdeingresosyegresos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_conceptosdeingresosyegresos.destroy
+call super::destroy
+end on
+
+type m_estructuradecostos from m_principal`m_estructuradecostos within m_plantillas
+end type
+
+on m_estructuradecostos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_estructuradecostos.destroy
+call super::destroy
+end on
+
+type m_documentosadministrativos from m_principal`m_documentosadministrativos within m_plantillas
+end type
+
+on m_documentosadministrativos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_documentosadministrativos.destroy
+call super::destroy
+end on
+
+type m_parametros from m_principal`m_parametros within m_configuraciones
+end type
+
+on m_parametros.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_parametros.destroy
+call super::destroy
+end on
+
+type m_actividadesxsituacion from m_principal`m_actividadesxsituacion within m_configuraciones
+end type
+
+on m_actividadesxsituacion.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_actividadesxsituacion.destroy
+call super::destroy
+end on
+
+type m_entregablesxactividad from m_principal`m_entregablesxactividad within m_configuraciones
+end type
+
+on m_entregablesxactividad.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_entregablesxactividad.destroy
+call super::destroy
+end on
+
+type m_responsablesxactividad from m_principal`m_responsablesxactividad within m_configuraciones
+end type
+
+on m_responsablesxactividad.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_responsablesxactividad.destroy
+call super::destroy
+end on
+
+type m_catalogosgenericos from m_principal`m_catalogosgenericos within m_configuraciones
+end type
+
+on m_catalogosgenericos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_catalogosgenericos.destroy
+call super::destroy
+end on
+
+type m_planoteca from m_principal`m_planoteca within m_configuraciones
+end type
+
+on m_planoteca.create
+call super::create
+end on
+
+on m_planoteca.destroy
+call super::destroy
+end on
+
+type m_tipoobraterc from m_principal`m_tipoobraterc within m_planoteca
+end type
+
+on m_tipoobraterc.create
+call super::create
+end on
+
+on m_tipoobraterc.destroy
+call super::destroy
+end on
+
+type m_tipohabilterc from m_principal`m_tipohabilterc within m_planoteca
+end type
+
+on m_tipohabilterc.create
+call super::create
+end on
+
+on m_tipohabilterc.destroy
+call super::destroy
+end on
+
+type menu_epifi from m_principal`menu_epifi within m_base_mnto
+end type
+
+on menu_epifi.create
+call super::create
+end on
+
+on menu_epifi.destroy
+call super::destroy
+end on
+
+type m_periodopmo from m_principal`m_periodopmo within menu_epifi
+end type
+
+on m_periodopmo.create
+call super::create
+end on
+
+on m_periodopmo.destroy
+call super::destroy
+end on
+
+type m_aprobacionpmo from m_principal`m_aprobacionpmo within menu_epifi
+end type
+
+on m_aprobacionpmo.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_aprobacionpmo.destroy
+call super::destroy
+end on
+
+type m_pmo from m_principal`m_pmo within menu_epifi
+end type
+
+on m_pmo.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_pmo.destroy
+call super::destroy
+end on
+
+type m_programaciondeinversiones from m_principal`m_programaciondeinversiones within menu_epifi
+end type
+
+on m_programaciondeinversiones.create
+call super::create
+end on
+
+on m_programaciondeinversiones.destroy
+call super::destroy
+end on
+
+type m_programacionderesultadosfisicos from m_principal`m_programacionderesultadosfisicos within menu_epifi
+end type
+
+on m_programacionderesultadosfisicos.create
+call super::create
+end on
+
+on m_programacionderesultadosfisicos.destroy
+call super::destroy
+end on
+
+type m_programaciondedesembolsos from m_principal`m_programaciondedesembolsos within menu_epifi
+end type
+
+on m_programaciondedesembolsos.create
+call super::create
+end on
+
+on m_programaciondedesembolsos.destroy
+call super::destroy
+end on
+
+type menu_gpo from m_principal`menu_gpo within m_base_mnto
+end type
+
+on menu_gpo.create
+call super::create
+end on
+
+on menu_gpo.destroy
+call super::destroy
+end on
+
+type m_proyectos from m_principal`m_proyectos within menu_gpo
+end type
+
+on m_proyectos.create
+call super::create
+end on
+
+on m_proyectos.destroy
+call super::destroy
+end on
+
+type m_registrodeproyectos from m_principal`m_registrodeproyectos within m_proyectos
+end type
+
+on m_registrodeproyectos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_registrodeproyectos.destroy
+call super::destroy
+end on
+
+type m_datosxfase from m_principal`m_datosxfase within m_proyectos
+end type
+
+on m_datosxfase.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_datosxfase.destroy
+call super::destroy
+end on
+
+type m_detalledeetapas from m_principal`m_detalledeetapas within m_proyectos
+end type
+
+on m_detalledeetapas.create
+call super::create
+end on
+
+on m_detalledeetapas.destroy
+call super::destroy
+end on
+
+type m_detallederecursos from m_principal`m_detallederecursos within m_proyectos
+end type
+
+on m_detallederecursos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detallederecursos.destroy
+call super::destroy
+end on
+
+type m_detallededistritosysectores from m_principal`m_detallededistritosysectores within m_proyectos
+end type
+
+on m_detallededistritosysectores.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detallededistritosysectores.destroy
+call super::destroy
+end on
+
+type m_detalledeactividades from m_principal`m_detalledeactividades within m_proyectos
+end type
+
+on m_detalledeactividades.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detalledeactividades.destroy
+call super::destroy
+end on
+
+type m_detalledefinanciamiento from m_principal`m_detalledefinanciamiento within m_proyectos
+end type
+
+on m_detalledefinanciamiento.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detalledefinanciamiento.destroy
+call super::destroy
+end on
+
+type m_detalledeegresoseingresos from m_principal`m_detalledeegresoseingresos within m_proyectos
+end type
+
+on m_detalledeegresoseingresos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detalledeegresoseingresos.destroy
+call super::destroy
+end on
+
+type m_detalledesituacionyavance from m_principal`m_detalledesituacionyavance within m_proyectos
+end type
+
+on m_detalledesituacionyavance.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detalledesituacionyavance.destroy
+call super::destroy
+end on
+
+type m_detalletecnicodelproyecto from m_principal`m_detalletecnicodelproyecto within m_proyectos
+end type
+
+on m_detalletecnicodelproyecto.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detalletecnicodelproyecto.destroy
+call super::destroy
+end on
+
+type m_detalledeestados from m_principal`m_detalledeestados within m_proyectos
+end type
+
+on m_detalledeestados.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detalledeestados.destroy
+call super::destroy
+end on
+
+type m_detallederiesgosdeproyectos from m_principal`m_detallederiesgosdeproyectos within m_proyectos
+end type
+
+on m_detallederiesgosdeproyectos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detallederiesgosdeproyectos.destroy
+call super::destroy
+end on
+
+type m_detalleentregablexactividad from m_principal`m_detalleentregablexactividad within m_proyectos
+end type
+
+on m_detalleentregablexactividad.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detalleentregablexactividad.destroy
+call super::destroy
+end on
+
+type m_seguimiento from m_principal`m_seguimiento within menu_gpo
+end type
+
+on m_seguimiento.create
+call super::create
+end on
+
+on m_seguimiento.destroy
+call super::destroy
+end on
+
+type m_seguimientodeproyectos from m_principal`m_seguimientodeproyectos within m_seguimiento
+end type
+
+on m_seguimientodeproyectos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_seguimientodeproyectos.destroy
+call super::destroy
+end on
+
+type m_tracking from m_principal`m_tracking within m_seguimiento
+end type
+
+on m_tracking.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_tracking.destroy
+call super::destroy
+end on
+
+type m_controldeentregables from m_principal`m_controldeentregables within m_seguimiento
+end type
+
+on m_controldeentregables.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_controldeentregables.destroy
+call super::destroy
+end on
+
+type m_detallederesumenejecutivo from m_principal`m_detallederesumenejecutivo within m_seguimiento
+end type
+
+on m_detallederesumenejecutivo.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_detallederesumenejecutivo.destroy
+call super::destroy
+end on
+
+type m_detallederesumenejecutivoespecifico from m_principal`m_detallederesumenejecutivoespecifico within m_seguimiento
+end type
+
+on m_detallederesumenejecutivoespecifico.create
+call super::create
+end on
+
+on m_detallederesumenejecutivoespecifico.destroy
+call super::destroy
+end on
+
+type m_convenios from m_principal`m_convenios within menu_gpo
+end type
+
+on m_convenios.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_convenios.destroy
+call super::destroy
+end on
+
+type m_desembolsosdeconvenios from m_principal`m_desembolsosdeconvenios within menu_gpo
+end type
+
+on m_desembolsosdeconvenios.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_desembolsosdeconvenios.destroy
+call super::destroy
+end on
+
+type m_contrataciones from m_principal`m_contrataciones within menu_gpo
+end type
+
+on m_contrataciones.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_contrataciones.destroy
+call super::destroy
+end on
+
+type m_documentosdecomunicacion from m_principal`m_documentosdecomunicacion within menu_gpo
+end type
+
+on m_documentosdecomunicacion.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_documentosdecomunicacion.destroy
+call super::destroy
+end on
+
+type m_controldedocumentosadjuntos from m_principal`m_controldedocumentosadjuntos within menu_gpo
+end type
+
+on m_controldedocumentosadjuntos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_controldedocumentosadjuntos.destroy
+call super::destroy
+end on
+
+type m_gp_obrasterc from m_principal`m_gp_obrasterc within menu_gpo
+end type
+
+on m_gp_obrasterc.create
+call super::create
+end on
+
+on m_gp_obrasterc.destroy
+call super::destroy
+end on
+
+type m_gp_reg_obrasterc from m_principal`m_gp_reg_obrasterc within m_gp_obrasterc
+end type
+
+on m_gp_reg_obrasterc.create
+call super::create
+end on
+
+on m_gp_reg_obrasterc.destroy
+call super::destroy
+end on
+
+type menu_elc from m_principal`menu_elc within m_base_mnto
+end type
+
+on menu_elc.create
+call super::create
+end on
+
+on menu_elc.destroy
+call super::destroy
+end on
+
+type m_edim from m_principal`m_edim within menu_elc
+end type
+
+on m_edim.create
+call super::create
+this.visible = false
+this.menuanimation = true
+end on
+
+on m_edim.destroy
+call super::destroy
+end on
+
+type m_pcmntodeseleccion from m_principal`m_pcmntodeseleccion within menu_elc
+end type
+
+on m_pcmntodeseleccion.create
+call super::create
+this.visible = false
+this.menuanimation = true
+end on
+
+on m_pcmntodeseleccion.destroy
+call super::destroy
+end on
+
+type m_ejecucioncontractual from m_principal`m_ejecucioncontractual within menu_elc
+end type
+
+on m_ejecucioncontractual.create
+call super::create
+this.visible = false
+this.menuanimation = true
+end on
+
+on m_ejecucioncontractual.destroy
+call super::destroy
+end on
+
+type m_fiscalizacion from m_principal`m_fiscalizacion within menu_elc
+end type
+
+on m_fiscalizacion.create
+call super::create
+this.visible = false
+this.menuanimation = true
+end on
+
+on m_fiscalizacion.destroy
+call super::destroy
+end on
+
+type m_absoluciondecontroversias from m_principal`m_absoluciondecontroversias within menu_elc
+end type
+
+on m_absoluciondecontroversias.create
+call super::create
+this.visible = false
+this.menuanimation = true
+end on
+
+on m_absoluciondecontroversias.destroy
+call super::destroy
+end on
+
+type m_reporteseinformes from m_principal`m_reporteseinformes within menu_elc
+end type
+
+on m_reporteseinformes.create
+call super::create
+this.visible = false
+this.menuanimation = true
+end on
+
+on m_reporteseinformes.destroy
+call super::destroy
+end on
+
+type m_catalogoselc from m_principal`m_catalogoselc within menu_elc
+end type
+
+on m_catalogoselc.create
+call super::create
+this.visible = false
+this.menuanimation = true
+end on
+
+on m_catalogoselc.destroy
+call super::destroy
+end on
+
+type menu_reportes from m_principal`menu_reportes within m_base_mnto
+end type
+
+on menu_reportes.create
+call super::create
+end on
+
+on menu_reportes.destroy
+call super::destroy
+end on
+
+type m_carteradeproyectosporetapa from m_principal`m_carteradeproyectosporetapa within menu_reportes
+end type
+
+on m_carteradeproyectosporetapa.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_carteradeproyectosporetapa.destroy
+call super::destroy
+end on
+
+type m_presupuestoporetapayequipo from m_principal`m_presupuestoporetapayequipo within menu_reportes
+end type
+
+on m_presupuestoporetapayequipo.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_presupuestoporetapayequipo.destroy
+call super::destroy
+end on
+
+type m_carteradeproyectosresumen from m_principal`m_carteradeproyectosresumen within menu_reportes
+end type
+
+on m_carteradeproyectosresumen.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_carteradeproyectosresumen.destroy
+call super::destroy
+end on
+
+type m_programacionmultianualdepresupuesto from m_principal`m_programacionmultianualdepresupuesto within menu_reportes
+end type
+
+on m_programacionmultianualdepresupuesto.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_programacionmultianualdepresupuesto.destroy
+call super::destroy
+end on
+
+type m_pspuestoporfuentesdefinanciamiento from m_principal`m_pspuestoporfuentesdefinanciamiento within menu_reportes
+end type
+
+on m_pspuestoporfuentesdefinanciamiento.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_pspuestoporfuentesdefinanciamiento.destroy
+call super::destroy
+end on
+
+type m_proyectosporcoordinador from m_principal`m_proyectosporcoordinador within menu_reportes
+end type
+
+on m_proyectosporcoordinador.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_proyectosporcoordinador.destroy
+call super::destroy
+end on
+
+type m_procesosdecontratacion from m_principal`m_procesosdecontratacion within menu_reportes
+end type
+
+on m_procesosdecontratacion.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_procesosdecontratacion.destroy
+call super::destroy
+end on
+
+type m_informedetresgeneraciones from m_principal`m_informedetresgeneraciones within menu_reportes
+end type
+
+on m_informedetresgeneraciones.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_informedetresgeneraciones.destroy
+call super::destroy
+end on
+
+type m_metasfisicas from m_principal`m_metasfisicas within menu_reportes
+end type
+
+on m_metasfisicas.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_metasfisicas.destroy
+call super::destroy
+end on
+
+type m_situaciondeconveniosconmvcs from m_principal`m_situaciondeconveniosconmvcs within menu_reportes
+end type
+
+on m_situaciondeconveniosconmvcs.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_situaciondeconveniosconmvcs.destroy
+call super::destroy
+end on
+
+type m_desembolsosdeconveniosconmvcs from m_principal`m_desembolsosdeconveniosconmvcs within menu_reportes
+end type
+
+on m_desembolsosdeconveniosconmvcs.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_desembolsosdeconveniosconmvcs.destroy
+call super::destroy
+end on
+
+type m_cumplimientodefonafe from m_principal`m_cumplimientodefonafe within menu_reportes
+end type
+
+on m_cumplimientodefonafe.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_cumplimientodefonafe.destroy
+call super::destroy
+end on
+
+type m_pmodelasunass from m_principal`m_pmodelasunass within menu_reportes
+end type
+
+on m_pmodelasunass.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_pmodelasunass.destroy
+call super::destroy
+end on
+
+type m_informesituacionaldeconveniosconmvcs from m_principal`m_informesituacionaldeconveniosconmvcs within menu_reportes
+end type
+
+on m_informesituacionaldeconveniosconmvcs.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_informesituacionaldeconveniosconmvcs.destroy
+call super::destroy
+end on
+
+type m_informeresumenejecutivo from m_principal`m_informeresumenejecutivo within menu_reportes
+end type
+
+on m_informeresumenejecutivo.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_informeresumenejecutivo.destroy
+call super::destroy
+end on
+
+type m_reportespersonalizados from m_principal`m_reportespersonalizados within menu_reportes
+end type
+
+on m_reportespersonalizados.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_reportespersonalizados.destroy
+call super::destroy
+end on
+
+type m_reportepersonalizadox from m_principal`m_reportepersonalizadox within m_reportespersonalizados
+end type
+
+on m_reportepersonalizadox.create
+call super::create
+end on
+
+on m_reportepersonalizadox.destroy
+call super::destroy
+end on
+
+type m_dd from m_principal`m_dd within m_reportespersonalizados
+end type
+
+on m_dd.create
+call super::create
+end on
+
+on m_dd.destroy
+call super::destroy
+end on
+
+type m_reportedinámicopredefinidos from m_principal`m_reportedinámicopredefinidos within m_reportespersonalizados
+end type
+
+on m_reportedinámicopredefinidos.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_reportedinámicopredefinidos.destroy
+call super::destroy
+end on
+
+type m_reportefichasunass from m_principal`m_reportefichasunass within menu_reportes
+end type
+
+on m_reportefichasunass.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_reportefichasunass.destroy
+call super::destroy
+end on
+
+type m_avancefisicovsavancefinancieroejecutado from m_principal`m_avancefisicovsavancefinancieroejecutado within menu_reportes
+end type
+
+on m_avancefisicovsavancefinancieroejecutado.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_avancefisicovsavancefinancieroejecutado.destroy
+call super::destroy
+end on
+
+type m_informegestionproyectomensual from m_principal`m_informegestionproyectomensual within menu_reportes
+end type
+
+on m_informegestionproyectomensual.create
+call super::create
+end on
+
+on m_informegestionproyectomensual.destroy
+call super::destroy
+end on
+
+type m_sccm from m_principal`m_sccm within m_base_mnto
+end type
+
+on m_sccm.create
+call super::create
+end on
+
+on m_sccm.destroy
+call super::destroy
+end on
+
+type m_mantenimientodemateriales from m_principal`m_mantenimientodemateriales within m_sccm
+end type
+
+on m_mantenimientodemateriales.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_mantenimientodemateriales.destroy
+call super::destroy
+end on
+
+type m_lineadeproducto from m_principal`m_lineadeproducto within m_mantenimientodemateriales
+end type
+
+on m_lineadeproducto.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_lineadeproducto.destroy
+call super::destroy
+end on
+
+type m_ensayosccm from m_principal`m_ensayosccm within m_mantenimientodemateriales
+end type
+
+on m_ensayosccm.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_ensayosccm.destroy
+call super::destroy
+end on
+
+type m_productosccm from m_principal`m_productosccm within m_mantenimientodemateriales
+end type
+
+on m_productosccm.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_productosccm.destroy
+call super::destroy
+end on
+
+type m_empresasccm from m_principal`m_empresasccm within m_mantenimientodemateriales
+end type
+
+on m_empresasccm.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_empresasccm.destroy
+call super::destroy
+end on
+
+type m_lotesccm from m_principal`m_lotesccm within m_mantenimientodemateriales
+end type
+
+on m_lotesccm.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_lotesccm.destroy
+call super::destroy
+end on
+
+type m_reportessccm from m_principal`m_reportessccm within m_sccm
+end type
+
+on m_reportessccm.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_reportessccm.destroy
+call super::destroy
+end on
+
+type m_stockdelotes from m_principal`m_stockdelotes within m_reportessccm
+end type
+
+on m_stockdelotes.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_stockdelotes.destroy
+call super::destroy
+end on
+
+type m_materialesentregadosporobra from m_principal`m_materialesentregadosporobra within m_reportessccm
+end type
+
+on m_materialesentregadosporobra.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_materialesentregadosporobra.destroy
+call super::destroy
+end on
+
+type m_protocolodeensayosporobras from m_principal`m_protocolodeensayosporobras within m_reportessccm
+end type
+
+on m_protocolodeensayosporobras.create
+call super::create
+this.toolbaritemvisible = false
+end on
+
+on m_protocolodeensayosporobras.destroy
+call super::destroy
+end on
+
+type menu_seguridad from m_principal`menu_seguridad within m_base_mnto
+end type
+
+on menu_seguridad.create
+call super::create
+end on
+
+on menu_seguridad.destroy
+call super::destroy
+end on
+
+type usuarios from m_principal`usuarios within menu_seguridad
+end type
+
+on usuarios.create
+call super::create
+end on
+
+on usuarios.destroy
+call super::destroy
+end on
+
+type modulos from m_principal`modulos within menu_seguridad
+end type
+
+on modulos.create
+call super::create
+end on
+
+on modulos.destroy
+call super::destroy
+end on
+
+type perfiles from m_principal`perfiles within menu_seguridad
+end type
+
+on perfiles.create
+call super::create
+end on
+
+on perfiles.destroy
+call super::destroy
+end on
+
+type accesos from m_principal`accesos within menu_seguridad
+end type
+
+on accesos.create
+call super::create
+end on
+
+on accesos.destroy
+call super::destroy
+end on
+
+type usuario-empresa from m_principal`usuario-empresa within menu_seguridad
+end type
+
+on usuario-empresa.create
+call super::create
+end on
+
+on usuario-empresa.destroy
+call super::destroy
+end on
+
+type cambioclave from m_principal`cambioclave within menu_seguridad
+end type
+
+on cambioclave.create
+call super::create
+end on
+
+on cambioclave.destroy
+call super::destroy
+end on
+
+type parametros-sistema from m_principal`parametros-sistema within menu_seguridad
+end type
+
+on parametros-sistema.create
+call super::create
+end on
+
+on parametros-sistema.destroy
+call super::destroy
+end on
+
+type m_2 from m_principal`m_2 within menu_seguridad
+end type
+
+on m_2.create
+call super::create
+end on
+
+on m_2.destroy
+call super::destroy
+end on
+
+type empresas from m_principal`empresas within menu_seguridad
+end type
+
+on empresas.create
+call super::create
+end on
+
+on empresas.destroy
+call super::destroy
+end on
+
+type m_herramientas from m_principal`m_herramientas within m_base_mnto
+end type
+
+on m_herramientas.create
+call super::create
+end on
+
+on m_herramientas.destroy
+call super::destroy
+end on
+
+type m_1 from m_principal`m_1 within m_herramientas
+end type
+
+on m_1.create
+call super::create
+end on
+
+on m_1.destroy
+call super::destroy
+end on
+
+type m_configurarimpresora from m_principal`m_configurarimpresora within m_herramientas
+end type
+
+on m_configurarimpresora.create
+call super::create
+end on
+
+on m_configurarimpresora.destroy
+call super::destroy
+end on
+
+type m_blockdenotas from m_principal`m_blockdenotas within m_herramientas
+end type
+
+on m_blockdenotas.create
+call super::create
+end on
+
+on m_blockdenotas.destroy
+call super::destroy
+end on
+
+type m_05 from m_principal`m_05 within m_herramientas
+end type
+
+on m_05.create
+call super::create
+end on
+
+on m_05.destroy
+call super::destroy
+end on
+
+type ventanas from m_principal`ventanas within m_herramientas
+end type
+
+on ventanas.create
+call super::create
+end on
+
+on ventanas.destroy
+call super::destroy
+end on
+
+type m_0 from m_principal`m_0 within ventanas
+end type
+
+on m_0.create
+call super::create
+end on
+
+on m_0.destroy
+call super::destroy
+end on
+
+type m_horizontal from m_principal`m_horizontal within ventanas
+end type
+
+on m_horizontal.create
+call super::create
+end on
+
+on m_horizontal.destroy
+call super::destroy
+end on
+
+type m_extendida from m_principal`m_extendida within ventanas
+end type
+
+on m_extendida.create
+call super::create
+end on
+
+on m_extendida.destroy
+call super::destroy
+end on
+
+type m_cascada from m_principal`m_cascada within ventanas
+end type
+
+on m_cascada.create
+call super::create
+end on
+
+on m_cascada.destroy
+call super::destroy
+end on
+
+type m_visorpowersoftreport from m_principal`m_visorpowersoftreport within m_herramientas
+end type
+
+on m_visorpowersoftreport.create
+call super::create
+end on
+
+on m_visorpowersoftreport.destroy
+call super::destroy
+end on
+
+type m_ayuda from m_principal`m_ayuda within m_base_mnto
+end type
+
+on m_ayuda.create
+call super::create
+end on
+
+on m_ayuda.destroy
+call super::destroy
+end on
+
+type m_acercadelsistema from m_principal`m_acercadelsistema within m_ayuda
+end type
+
+on m_acercadelsistema.create
+call super::create
+end on
+
+on m_acercadelsistema.destroy
+call super::destroy
+end on
+
+type m_registro from menu within m_base_mnto
+m_nuevo m_nuevo
+m_modificar m_modificar
+m_anular m_anular
+m_filtrar m_filtrar
+m_exportar m_exportar
+m_recuperar m_recuperar
+m_vistaprevia m_vistaprevia
+m_borrar m_borrar
+m_activar m_activar
+m_cerrar m_cerrar
+end type
+
+on m_registro.create
+call super::create
+this.visible = false
+this.text = "Registro"
+this.microhelp = "Actualiza Información del Registro"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.menutitletext = "Registro"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbargradient = true
+this.bitmapgradient = true
+this.m_nuevo=create m_nuevo
+this.m_modificar=create m_modificar
+this.m_anular=create m_anular
+this.m_filtrar=create m_filtrar
+this.m_exportar=create m_exportar
+this.m_recuperar=create m_recuperar
+this.m_vistaprevia=create m_vistaprevia
+this.m_borrar=create m_borrar
+this.m_activar=create m_activar
+this.m_cerrar=create m_cerrar
+this.Item[UpperBound(this.Item)+1]=this.m_nuevo
+this.Item[UpperBound(this.Item)+1]=this.m_modificar
+this.Item[UpperBound(this.Item)+1]=this.m_anular
+this.Item[UpperBound(this.Item)+1]=this.m_filtrar
+this.Item[UpperBound(this.Item)+1]=this.m_exportar
+this.Item[UpperBound(this.Item)+1]=this.m_recuperar
+this.Item[UpperBound(this.Item)+1]=this.m_vistaprevia
+this.Item[UpperBound(this.Item)+1]=this.m_borrar
+this.Item[UpperBound(this.Item)+1]=this.m_activar
+this.Item[UpperBound(this.Item)+1]=this.m_cerrar
+end on
+
+on m_registro.destroy
+call super::destroy
+destroy(this.m_nuevo)
+destroy(this.m_modificar)
+destroy(this.m_anular)
+destroy(this.m_filtrar)
+destroy(this.m_exportar)
+destroy(this.m_recuperar)
+destroy(this.m_vistaprevia)
+destroy(this.m_borrar)
+destroy(this.m_activar)
+destroy(this.m_cerrar)
+end on
+
+type m_nuevo from menu within m_registro
+end type
+
+event clicked;Parentwindow.TriggerEvent("ue_adicionar")
+end event
+
+on m_nuevo.create
+call super::create
+this.visible = false
+this.text = "Adicionar"
+this.microhelp = "Adicionar Registro"
+this.toolbaritemname = "new!"
+this.toolbaritemtext = "Adicionar"
+this.menuimage = "New!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_nuevo.destroy
+call super::destroy
+end on
+
+type m_modificar from menu within m_registro
+end type
+
+event clicked;Parentwindow.TriggerEvent("ue_modificar")
+end event
+
+on m_modificar.create
+call super::create
+this.visible = false
+this.text = "Modificar"
+this.microhelp = "Modificar Registro"
+this.toolbaritemname = "pastespecial!"
+this.toolbaritemtext = "Modificar"
+this.menuimage = "PasteSpecial!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_modificar.destroy
+call super::destroy
+end on
+
+type m_anular from menu within m_registro
+end type
+
+event clicked;Parentwindow.TriggerEvent("ue_anular")
+end event
+
+on m_anular.create
+call super::create
+this.visible = false
+this.text = "Anular"
+this.microhelp = "Inactiva Registro - Marca como Anulado"
+this.toolbaritemname = "custom080!"
+this.toolbaritemtext = "Anular"
+this.menuimage = "Custom080!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_anular.destroy
+call super::destroy
+end on
+
+type m_filtrar from menu within m_registro
+end type
+
+event clicked;Parentwindow.TriggerEvent("ue_filtrar")
+end event
+
+on m_filtrar.create
+call super::create
+this.visible = false
+this.text = "Filtrar"
+this.microhelp = "Filtrar Registros"
+this.toolbaritemname = "datamanip!"
+this.toolbaritemtext = "Filtrar"
+this.menuimage = "DataManip!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_filtrar.destroy
+call super::destroy
+end on
+
+type m_exportar from menu within m_registro
+end type
+
+event clicked;Parentwindow.TriggerEvent("ue_exportar")
+end event
+
+on m_exportar.create
+call super::create
+this.visible = false
+this.text = "Exportar Excel"
+this.microhelp = "Exportar los registros a excel"
+this.toolbaritemname = "imagenes\Excel.ico"
+this.toolbaritemtext = "Exportar Excel"
+this.menuimage = "imagenes\Excel.ico"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_exportar.destroy
+call super::destroy
+end on
+
+type m_recuperar from menu within m_registro
+end type
+
+event clicked;Parentwindow.TriggerEvent("ue_recuperar")
+end event
+
+on m_recuperar.create
+call super::create
+this.visible = false
+this.text = "Recuperar"
+this.microhelp = "Refrescar registros de la Base de Datos"
+this.toolbaritemname = "retrieve!"
+this.toolbaritemtext = "Recuperar"
+this.menuimage = "Retrieve!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_recuperar.destroy
+call super::destroy
+end on
+
+type m_vistaprevia from menu within m_registro
+end type
+
+event clicked;Parentwindow.TriggerEvent("ue_preliminar")
+end event
+
+on m_vistaprevia.create
+call super::create
+this.visible = false
+this.text = "Vista Previa"
+this.microhelp = "Vista Preliminar"
+this.toolbaritemname = "preview!"
+this.toolbaritemtext = "Vista Previa"
+this.menuimage = "Preview!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_vistaprevia.destroy
+call super::destroy
+end on
+
+type m_borrar from menu within m_registro
+end type
+
+event clicked;Parentwindow.TriggerEvent("ue_borrar")
+end event
+
+on m_borrar.create
+call super::create
+this.visible = false
+this.text = "Eliminar"
+this.microhelp = "Eliminar Registro"
+this.toolbaritemname = "Hand!"
+this.toolbaritemtext = "Eliminar"
+this.menuimage = "Hand!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_borrar.destroy
+call super::destroy
+end on
+
+type m_activar from menu within m_registro
+end type
+
+event clicked;Parentwindow.TriggerEvent("ue_activar")
+end event
+
+on m_activar.create
+call super::create
+this.visible = false
+this.text = "Activar"
+this.microhelp = "Activar registro Anulado"
+this.toolbaritemname = "custom038!"
+this.toolbaritemtext = "Activar Registro Anulado"
+this.menuimage = "Custom038!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_activar.destroy
+call super::destroy
+end on
+
+type m_cerrar from menu within m_registro
+end type
+
+event clicked;Parentwindow.TriggerEvent("ue_salir")
+end event
+
+on m_cerrar.create
+call super::create
+this.visible = false
+this.text = "Cerrar"
+this.microhelp = "Cerrar Ventana"
+this.toolbaritemname = "exit!"
+this.toolbaritemtext = "Cerrar Ventana"
+this.menuimage = "Exit!"
+this.menustyle = contemporarymenu!
+this.menubackcolor = 16777215
+this.menuhighlightcolor = 8388736
+this.textsize = -11
+this.weight = 700
+this.facename = "Tahoma"
+this.titlebackcolor = 12639424
+this.bitmapbackcolor = 15780518
+this.menutitles = true
+this.menubitmaps = true
+this.menuanimation = true
+this.titlegradient = true
+this.toolbarstyle = contemporarytoolbar!
+this.toolbartextcolor = 33554432
+this.toolbarbackcolor = 15780518
+this.toolbarhighlightcolor = 134217859
+this.toolbaranimation = true
+this.toolbargradient = true
+this.bitmapgradient = true
+end on
+
+on m_cerrar.destroy
+call super::destroy
+end on
+
